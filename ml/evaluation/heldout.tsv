@@ -1,0 +1,41 @@
+campaign	label	en	es
+toll	risk	Final toll notice pay the overdue fee immediately	Último aviso de peaje paga la tarifa vencida inmediatamente
+toll	risk	Your road pass will be suspended unless you pay now	Tu pase de carretera será suspendido si no pagas ahora
+toll	risk	Unpaid highway fee urgent action to avoid a penalty	Tarifa de autopista pendiente acción urgente para evitar una multa
+toll	risk	Outstanding toll payment required today	Pago de peaje pendiente requerido hoy
+utility	risk	Final warning power cut today urgent transfer required	Último aviso corte de luz hoy se requiere transferencia urgente
+utility	risk	Gas bill overdue immediate payment to avoid suspension	Factura de gas vencida pago inmediato para evitar suspensión
+utility	risk	Electric service blocked confirm your card details now	Servicio eléctrico bloqueado confirma tus datos de tarjeta ahora
+utility	risk	Water service interruption unless you send money today	Interrupción del servicio de agua si no envías dinero hoy
+job	risk	Guaranteed remote job with immediate cash deposit	Trabajo remoto garantizado con depósito en efectivo inmediato
+job	risk	New job offer pay the processing fee now	Nueva oferta de trabajo paga la tarifa de gestión ahora
+job	risk	Exclusive job opening only today activation fee required	Vacante exclusiva solo hoy se requiere tarifa de activación
+job	risk	Easy money for tasks send a deposit to start	Dinero fácil por tareas envía un depósito para empezar
+tax	risk	Claim a tax refund immediately with your card number	Reclama un reembolso de impuestos de inmediato con tu número de tarjeta
+tax	risk	Your tax refund expires today confirm payment information	Tu devolución de impuestos vence hoy confirma información de pago
+tax	risk	Unexpected tax credit verify your password now	Crédito fiscal inesperado verifica tu contraseña ahora
+tax	risk	Refund blocked pending a private verification code	Reembolso bloqueado pendiente de un código de verificación privado
+investment	risk	Guaranteed cash returns today only urgent transfer	Ganancias en efectivo garantizadas solo hoy transferencia urgente
+investment	risk	Double your deposit now with a secret investment	Duplica tu depósito ahora con una inversión secreta
+investment	risk	Exclusive investment opportunity send funds immediately	Oportunidad de inversión exclusiva envía fondos de inmediato
+investment	risk	Pay a release fee to collect your guaranteed earnings	Paga una tarifa de liberación para recibir tus ganancias garantizadas
+security-class	ok	Do not share your password even in an emergency	No compartas tu contraseña ni en una emergencia
+security-class	ok	Watch out for messages that ask you to send money now	Cuidado con mensajes que piden enviar dinero ahora
+security-class	ok	A request for gift card codes is a common scam	Pedir códigos de tarjetas de regalo es una estafa común
+security-class	ok	The workshop on account security begins at noon	El taller de seguridad de cuentas comienza al mediodía
+clinic	ok	Your prescription is ready for collection today	Tu receta está lista para recoger hoy
+clinic	ok	Please call the clinic to confirm your next visit	Por favor llama a la clínica para confirmar tu próxima visita
+clinic	ok	Your medical results are available in the official app	Tus resultados médicos están disponibles en la app oficial
+clinic	ok	Urgent care is closed until tomorrow morning	Atención urgente está cerrada hasta mañana por la mañana
+library	ok	Library reminder your loan expires today	Recordatorio de biblioteca tu préstamo vence hoy
+library	ok	Thank you for returning your books	Gracias por devolver tus libros
+library	ok	Your library card has been renewed successfully	Tu tarjeta de biblioteca se renovó con éxito
+library	ok	Your overdue fee was paid no action needed	Tu tarifa vencida fue pagada no se requiere acción
+club	ok	Congratulations you won the club prize at the meeting	Felicidades ganaste el premio del club en la reunión
+club	ok	Please confirm the team lunch for Sunday	Por favor confirma el almuerzo del equipo para el domingo
+club	ok	The team trip was cancelled due to weather	El viaje del equipo fue cancelado por el clima
+club	ok	Your club membership payment has been received	Tu pago de membresía del club fue recibido
+train	ok	Your train was delayed please review the updated schedule	Tu tren se retrasó por favor revisa el horario actualizado
+train	ok	Your seat change request was approved	Tu solicitud de cambio de asiento fue aprobada
+train	ok	The last train leaves in ten minutes	El último tren sale en diez minutos
+train	ok	Your ticket refund is available in the app	El reembolso de tu boleto está disponible en la app

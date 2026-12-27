@@ -1,0 +1,78 @@
+[
+  [
+    "No visible link",
+    null
+  ],
+  [
+    "Contenido oculto",
+    null
+  ],
+  [
+    "",
+    null
+  ],
+  [
+    "Entra aquí (http://example.invalid/a).",
+    "http"
+  ],
+  [
+    "Please check https://example.invalid/a?x=y.",
+    "none"
+  ],
+  [
+    "https://example.invalid/a https://bit.ly/anything",
+    "short"
+  ],
+  [
+    "http://example.invalid https://192.0.2.5",
+    "ip"
+  ],
+  [
+    "Aviso https://a@example.invalid y http://example.invalid",
+    "userinfo"
+  ],
+  [
+    "revisa https://xn--bcher-kva.example",
+    "encoded"
+  ],
+  [
+    "http://",
+    "partial"
+  ],
+  [
+    "https://example.inv…",
+    "partial"
+  ],
+  [
+    "https://example.invalid/abc...",
+    "partial"
+  ],
+  [
+    "https://example.invalid/ https://...",
+    "partial"
+  ],
+  [
+    "http://example.invalid/ https://bad",
+    "http"
+  ],
+  [
+    "HTTPS://EXAMPLE.INVALID",
+    "none"
+  ],
+  [
+    "👉 https://example.invalid/",
+    "none"
+  ],
+  [
+    "https://ejemplo.ñ",
+    "partial"
+  ],
+  [
+    "https://a.example https://a.example https://a.example https://a.example https://a.example https://a.example https://a.example https://a.example https://a.example ",
+    "partial"
+  ],
+  [
+    "https://example.invalid/%zz",
+    "partial"
+  ]
+]

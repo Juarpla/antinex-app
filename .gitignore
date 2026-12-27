@@ -1,0 +1,26 @@
+# Keys and local overrides must stay outside source control and mobile bundles.
+.env
+.env.*
+!.env.example
+*.p8
+*.p12
+*.pem
+*.jks
+*.mobileprovision
+*.keystore
+*.gguf
+.DS_Store
+node_modules/
+*.log
+__pycache__/
+
+# Local tooling and independently versioned API checkout
+/backend/
+/.agents/
+/.codex/
+/.impeccable/
+.dev.vars*
+.wrangler/
+*.xcresult/
+*.apk
+*.aab

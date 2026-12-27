@@ -1,0 +1,443 @@
+{
+  "platform": "macOS arm64 CPU, network denied",
+  "model": "LFM2.5-350M-QAD-Q4_0",
+  "runtime": "llama.cpp b8980",
+  "p95FirstMs": 371.184,
+  "p95TotalMs": 908.607,
+  "maxRssIncreaseBytes": 499482624,
+  "maxTokens": 93,
+  "measurements": [
+    {
+      "locale": "en-US",
+      "reason": "ip",
+      "firstMs": 371.184,
+      "totalMs": 900.185,
+      "tokens": 63,
+      "rssIncreaseBytes": 490012672,
+      "answer": "This check did not visit the site, so its contents remain unverified. Use a trusted bookmark instead of entering personal details through this link."
+    },
+    {
+      "locale": "en-US",
+      "reason": "http",
+      "firstMs": 196.632,
+      "totalMs": 640.615,
+      "tokens": 63,
+      "rssIncreaseBytes": 491569152,
+      "answer": "This check did not visit the site, so its contents remain unverified. Use a trusted bookmark instead of entering personal details through this link."
+    },
+    {
+      "locale": "en-US",
+      "reason": "userinfo",
+      "firstMs": 191.531,
+      "totalMs": 709.706,
+      "tokens": 69,
+      "rssIncreaseBytes": 494993408,
+      "answer": "This check did not visit the site, so its contents remain unverified. Use a trusted bookmark instead of entering personal details through this link."
+    },
+    {
+      "locale": "en-US",
+      "reason": "encoded",
+      "firstMs": 190.584,
+      "totalMs": 632.105,
+      "tokens": 66,
+      "rssIncreaseBytes": 494993408,
+      "answer": "This check did not visit the site, so its contents remain unverified. Use a trusted bookmark instead of entering personal details through this link."
+    },
+    {
+      "locale": "en-US",
+      "reason": "short",
+      "firstMs": 204.585,
+      "totalMs": 417.058,
+      "tokens": 25,
+      "rssIncreaseBytes": 495108096,
+      "answer": "The final destination is still unknown. Use a trusted bookmark instead of entering personal details through this link."
+    },
+    {
+      "locale": "en-US",
+      "reason": "partial",
+      "firstMs": 192.78,
+      "totalMs": 355.563,
+      "tokens": 24,
+      "rssIncreaseBytes": 495108096,
+      "answer": "The final destination is still unknown. Use a trusted bookmark instead of entering personal details through this link."
+    },
+    {
+      "locale": "en-US",
+      "reason": "none",
+      "firstMs": 196.166,
+      "totalMs": 392.664,
+      "tokens": 28,
+      "rssIncreaseBytes": 495190016,
+      "answer": "A link’s appearance cannot prove who controls the site. Use a trusted bookmark instead of entering personal details through this link."
+    },
+    {
+      "locale": "en-US",
+      "reason": "unreadable",
+      "firstMs": 191.563,
+      "totalMs": 461.373,
+      "tokens": 37,
+      "rssIncreaseBytes": 495190016,
+      "answer": "The wording alone cannot verify who sent the message. If asked for a code, keep it private and check the request in the official app."
+    },
+    {
+      "locale": "en-US",
+      "reason": "textHigh",
+      "firstMs": 209.336,
+      "totalMs": 440.616,
+      "tokens": 34,
+      "rssIncreaseBytes": 495190016,
+      "answer": "The wording alone cannot verify who sent the message. If asked for a code, keep it private and check the request in the official app."
+    },
+    {
+      "locale": "en-US",
+      "reason": "textLow",
+      "firstMs": 191.942,
+      "totalMs": 423.947,
+      "tokens": 34,
+      "rssIncreaseBytes": 495206400,
+      "answer": "The wording alone cannot verify who sent the message. If asked for a code, keep it private and check the request in the official app."
+    },
+    {
+      "locale": "en-US",
+      "reason": "textUnsure",
+      "firstMs": 194.852,
+      "totalMs": 435.703,
+      "tokens": 35,
+      "rssIncreaseBytes": 495386624,
+      "answer": "The wording alone cannot verify who sent the message. If asked for a code, keep it private and check the request in the official app."
+    },
+    {
+      "locale": "en-US",
+      "reason": "textLimited",
+      "firstMs": 186.936,
+      "totalMs": 442.497,
+      "tokens": 37,
+      "rssIncreaseBytes": 495386624,
+      "answer": "The wording alone cannot verify who sent the message. If asked for a code, keep it private and check the request in the official app."
+    },
+    {
+      "locale": "en-US",
+      "reason": "textUnavailable",
+      "firstMs": 194.359,
+      "totalMs": 776.588,
+      "tokens": 50,
+      "rssIncreaseBytes": 495386624,
+      "answer": "The wording alone cannot verify who sent the message. If asked for a code, keep it private and check the request in the official app."
+    },
+    {
+      "locale": "en-US",
+      "reason": "audioHigh",
+      "firstMs": 341.222,
+      "totalMs": 743.288,
+      "tokens": 59,
+      "rssIncreaseBytes": 496320512,
+      "answer": "The recording alone cannot verify the speaker’s identity. If someone asks for money, pause and call them using a saved number."
+    },
+    {
+      "locale": "en-US",
+      "reason": "audioLow",
+      "firstMs": 330.225,
+      "totalMs": 668.781,
+      "tokens": 42,
+      "rssIncreaseBytes": 497516544,
+      "answer": "The recording alone cannot verify the speaker’s identity. If someone asks for money, pause and call them using a saved number."
+    },
+    {
+      "locale": "en-US",
+      "reason": "audioUnsure",
+      "firstMs": 188.008,
+      "totalMs": 473.826,
+      "tokens": 43,
+      "rssIncreaseBytes": 497516544,
+      "answer": "The recording alone cannot verify the speaker’s identity. If someone asks for money, pause and call them using a saved number."
+    },
+    {
+      "locale": "en-US",
+      "reason": "audio",
+      "firstMs": 193.455,
+      "totalMs": 431.253,
+      "tokens": 34,
+      "rssIncreaseBytes": 497516544,
+      "answer": "The recording alone cannot verify the speaker’s identity. If someone asks for money, pause and call them using a saved number."
+    },
+    {
+      "locale": "en-US",
+      "reason": "audioShort",
+      "firstMs": 237.144,
+      "totalMs": 708.928,
+      "tokens": 59,
+      "rssIncreaseBytes": 497516544,
+      "answer": "The recording alone cannot verify the speaker’s identity. If someone asks for money, pause and call them using a saved number."
+    },
+    {
+      "locale": "en-US",
+      "reason": "audioLong",
+      "firstMs": 202.439,
+      "totalMs": 648.814,
+      "tokens": 59,
+      "rssIncreaseBytes": 497516544,
+      "answer": "The recording alone cannot verify the speaker’s identity. If someone asks for money, pause and call them using a saved number."
+    },
+    {
+      "locale": "en-US",
+      "reason": "audioQuiet",
+      "firstMs": 207.749,
+      "totalMs": 644.382,
+      "tokens": 57,
+      "rssIncreaseBytes": 497516544,
+      "answer": "The recording alone cannot verify the speaker’s identity. If someone asks for money, pause and call them using a saved number."
+    },
+    {
+      "locale": "en-US",
+      "reason": "audioUnsupported",
+      "firstMs": 194.5,
+      "totalMs": 463.102,
+      "tokens": 41,
+      "rssIncreaseBytes": 497516544,
+      "answer": "The recording alone cannot verify the speaker’s identity. If someone asks for money, pause and call them using a saved number."
+    },
+    {
+      "locale": "en-US",
+      "reason": "audioCorrupt",
+      "firstMs": 186.437,
+      "totalMs": 435.614,
+      "tokens": 35,
+      "rssIncreaseBytes": 497516544,
+      "answer": "The recording alone cannot verify the speaker’s identity. If someone asks for money, pause and call them using a saved number."
+    },
+    {
+      "locale": "en-US",
+      "reason": "audioUnavailable",
+      "firstMs": 192.849,
+      "totalMs": 449.73,
+      "tokens": 39,
+      "rssIncreaseBytes": 497516544,
+      "answer": "The recording alone cannot verify the speaker’s identity. If someone asks for money, pause and call them using a saved number."
+    },
+    {
+      "locale": "en-US",
+      "reason": "outage",
+      "firstMs": 204.195,
+      "totalMs": 527.575,
+      "tokens": 44,
+      "rssIncreaseBytes": 497516544,
+      "answer": "You may need to reach family without internet access. Agree on a meeting place with your family and keep the address in the vault."
+    },
+    {
+      "locale": "es-419",
+      "reason": "ip",
+      "firstMs": 206.565,
+      "totalMs": 500.421,
+      "tokens": 36,
+      "rssIncreaseBytes": 497516544,
+      "answer": "El aspecto del enlace no permite confirmar quién controla el sitio. Abre directamente la app oficial para comprobar si aparece la misma solicitud."
+    },
+    {
+      "locale": "es-419",
+      "reason": "http",
+      "firstMs": 224.289,
+      "totalMs": 596.58,
+      "tokens": 42,
+      "rssIncreaseBytes": 497516544,
+      "answer": "El aspecto del enlace no permite confirmar quién controla el sitio. Abre directamente la app oficial para comprobar si aparece la misma solicitud."
+    },
+    {
+      "locale": "es-419",
+      "reason": "userinfo",
+      "firstMs": 215.02,
+      "totalMs": 467.889,
+      "tokens": 36,
+      "rssIncreaseBytes": 497516544,
+      "answer": "El aspecto del enlace no permite confirmar quién controla el sitio. Abre directamente la app oficial para comprobar si aparece la misma solicitud."
+    },
+    {
+      "locale": "es-419",
+      "reason": "encoded",
+      "firstMs": 195.995,
+      "totalMs": 486.338,
+      "tokens": 43,
+      "rssIncreaseBytes": 497516544,
+      "answer": "El aspecto del enlace no permite confirmar quién controla el sitio. Abre directamente la app oficial para comprobar si aparece la misma solicitud."
+    },
+    {
+      "locale": "es-419",
+      "reason": "short",
+      "firstMs": 198.201,
+      "totalMs": 448.351,
+      "tokens": 35,
+      "rssIncreaseBytes": 497516544,
+      "answer": "El destino final sigue sin conocerse. Usa un marcador de confianza y evita ingresar datos personales desde este enlace."
+    },
+    {
+      "locale": "es-419",
+      "reason": "partial",
+      "firstMs": 195.246,
+      "totalMs": 478.3,
+      "tokens": 41,
+      "rssIncreaseBytes": 497516544,
+      "answer": "El aspecto del enlace no permite confirmar quién controla el sitio. Abre directamente la app oficial para comprobar si aparece la misma solicitud."
+    },
+    {
+      "locale": "es-419",
+      "reason": "none",
+      "firstMs": 199.639,
+      "totalMs": 460.635,
+      "tokens": 38,
+      "rssIncreaseBytes": 497516544,
+      "answer": "El aspecto del enlace no permite confirmar quién controla el sitio. Abre directamente la app oficial para comprobar si aparece la misma solicitud."
+    },
+    {
+      "locale": "es-419",
+      "reason": "unreadable",
+      "firstMs": 193.249,
+      "totalMs": 516.583,
+      "tokens": 45,
+      "rssIncreaseBytes": 497516544,
+      "answer": "La redacción por sí sola no permite verificar quién envió el mensaje. Si te piden un código, no lo compartas y revisa la solicitud en la app oficial."
+    },
+    {
+      "locale": "es-419",
+      "reason": "textHigh",
+      "firstMs": 196.022,
+      "totalMs": 481.118,
+      "tokens": 42,
+      "rssIncreaseBytes": 497516544,
+      "answer": "La redacción por sí sola no permite verificar quién envió el mensaje. Si te piden un código, no lo compartas y revisa la solicitud en la app oficial."
+    },
+    {
+      "locale": "es-419",
+      "reason": "textLow",
+      "firstMs": 192.519,
+      "totalMs": 443.928,
+      "tokens": 37,
+      "rssIncreaseBytes": 497516544,
+      "answer": "La redacción por sí sola no permite verificar quién envió el mensaje. Antes de actuar, inicia otra conversación con un contacto que ya conozcas."
+    },
+    {
+      "locale": "es-419",
+      "reason": "textUnsure",
+      "firstMs": 207.418,
+      "totalMs": 474.09,
+      "tokens": 38,
+      "rssIncreaseBytes": 497516544,
+      "answer": "La redacción por sí sola no permite verificar quién envió el mensaje. Antes de actuar, inicia otra conversación con un contacto que ya conozcas."
+    },
+    {
+      "locale": "es-419",
+      "reason": "textLimited",
+      "firstMs": 199.191,
+      "totalMs": 542.459,
+      "tokens": 46,
+      "rssIncreaseBytes": 497516544,
+      "answer": "La redacción por sí sola no permite verificar quién envió el mensaje. Si te piden un código, no lo compartas y revisa la solicitud en la app oficial."
+    },
+    {
+      "locale": "es-419",
+      "reason": "textUnavailable",
+      "firstMs": 206.024,
+      "totalMs": 521.295,
+      "tokens": 46,
+      "rssIncreaseBytes": 497516544,
+      "answer": "La redacción por sí sola no permite verificar quién envió el mensaje. Si te piden un código, no lo compartas y revisa la solicitud en la app oficial."
+    },
+    {
+      "locale": "es-419",
+      "reason": "audioHigh",
+      "firstMs": 196.416,
+      "totalMs": 861.619,
+      "tokens": 93,
+      "rssIncreaseBytes": 497516544,
+      "answer": "La compresión puede distorsionar una voz real, así que esta señal no demuestra que sea un clon. Si te piden dinero, espera y llama a esa persona a un número que ya tengas guardado."
+    },
+    {
+      "locale": "es-419",
+      "reason": "audioLow",
+      "firstMs": 197.75,
+      "totalMs": 627.989,
+      "tokens": 49,
+      "rssIncreaseBytes": 497614848,
+      "answer": "La grabación por sí sola no permite confirmar quién habla. Si te piden dinero, espera y llama a esa persona a un número que ya tengas guardado."
+    },
+    {
+      "locale": "es-419",
+      "reason": "audioUnsure",
+      "firstMs": 196.278,
+      "totalMs": 570.882,
+      "tokens": 46,
+      "rssIncreaseBytes": 497614848,
+      "answer": "La grabación por sí sola no permite confirmar quién habla. Si te piden dinero, espera y llama a esa persona a un número que ya tengas guardado."
+    },
+    {
+      "locale": "es-419",
+      "reason": "audio",
+      "firstMs": 216.606,
+      "totalMs": 570.305,
+      "tokens": 43,
+      "rssIncreaseBytes": 497614848,
+      "answer": "La grabación por sí sola no permite confirmar quién habla. Si te piden dinero, espera y llama a esa persona a un número que ya tengas guardado."
+    },
+    {
+      "locale": "es-419",
+      "reason": "audioShort",
+      "firstMs": 243.423,
+      "totalMs": 653.566,
+      "tokens": 39,
+      "rssIncreaseBytes": 497614848,
+      "answer": "La grabación por sí sola no permite confirmar quién habla. Si te piden dinero, espera y llama a esa persona a un número que ya tengas guardado."
+    },
+    {
+      "locale": "es-419",
+      "reason": "audioLong",
+      "firstMs": 235.94,
+      "totalMs": 727.884,
+      "tokens": 45,
+      "rssIncreaseBytes": 497614848,
+      "answer": "La grabación por sí sola no permite confirmar quién habla. Si te piden dinero, espera y llama a esa persona a un número que ya tengas guardado."
+    },
+    {
+      "locale": "es-419",
+      "reason": "audioQuiet",
+      "firstMs": 280.067,
+      "totalMs": 798.091,
+      "tokens": 41,
+      "rssIncreaseBytes": 499302400,
+      "answer": "La grabación por sí sola no permite confirmar quién habla. Si te piden dinero, espera y llama a esa persona a un número que ya tengas guardado."
+    },
+    {
+      "locale": "es-419",
+      "reason": "audioUnsupported",
+      "firstMs": 193.563,
+      "totalMs": 574.212,
+      "tokens": 45,
+      "rssIncreaseBytes": 499302400,
+      "answer": "La grabación por sí sola no permite confirmar quién habla. Si te piden dinero, espera y llama a esa persona a un número que ya tengas guardado."
+    },
+    {
+      "locale": "es-419",
+      "reason": "audioCorrupt",
+      "firstMs": 252.017,
+      "totalMs": 908.607,
+      "tokens": 46,
+      "rssIncreaseBytes": 499302400,
+      "answer": "La grabación por sí sola no permite confirmar quién habla. Si te piden dinero, espera y llama a esa persona a un número que ya tengas guardado."
+    },
+    {
+      "locale": "es-419",
+      "reason": "audioUnavailable",
+      "firstMs": 1159.32,
+      "totalMs": 2416.49,
+      "tokens": 45,
+      "rssIncreaseBytes": 499482624,
+      "answer": "La grabación por sí sola no permite confirmar quién habla. Si te piden dinero, espera y llama a esa persona a un número que ya tengas guardado."
+    },
+    {
+      "locale": "es-419",
+      "reason": "outage",
+      "firstMs": 578.509,
+      "totalMs": 1318.63,
+      "tokens": 43,
+      "rssIncreaseBytes": 499482624,
+      "answer": "Durante un corte podrías perder acceso a tus contactos en línea. Acuerda un punto de encuentro con tu familia y guarda la dirección en la bóveda."
+    }
+  ]
+}

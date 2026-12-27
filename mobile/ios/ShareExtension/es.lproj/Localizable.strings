@@ -1,0 +1,5 @@
+"share.receiving" = "Preparando el elemento…";
+"share.received" = "Abre Antinex para revisar el elemento compartido.";
+"share.failed" = "Abre Antinex para procesar los pendientes y vuelve a compartir un enlace, texto o audio.";
+"share.tooLarge" = "Comparte un enlace de hasta 4 KB, texto de hasta 8 KB o audio de hasta 8 MB.";
+"share.done" = "Listo";

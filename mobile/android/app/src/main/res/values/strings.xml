@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Antinex</string>
+    <string name="notification_listener_name">Antinex notification listener</string>
+    <string name="risk_channel">Link alerts</string>
+    <string name="risk_title">Risk detected in a link</string>
+    <string name="risk_body">Open Antinex to review the finding.</string>
+    <string name="share_failed">Could not import this item. Share text up to 8 KB or audio up to 8 MB.</string>
+    <string name="share_audio">Inconclusive. Experimental voice analysis cannot confirm identity. Call a known number.</string>
+    <string name="audio_length">Inconclusive. Use 4–30 seconds with clear speech from the start.</string>
+    <string name="audio_format">Inconclusive. Try a complete Opus (Ogg) or WAV file at 16 or 48 kHz.</string>
+    <string name="share_clear">No signals detected in the link structure. Verify the sender.</string>
+    <string name="share_uncertain">Inconclusive. Open the result to see why.</string>
+    <string name="share_done">Done</string>
+    <string name="share_open">View result</string>
+    <string name="text_high">Possible scam. Experimental text signal. Check the sender independently.</string>
+    <string name="text_low">Weak signal. Verify the sender before sharing information.</string>
+</resources>

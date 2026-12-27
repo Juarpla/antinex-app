@@ -1,0 +1,1033 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		06CBA9AF87912F87CB28A3A8 /* ShareInbox.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11F5208707A25612A7C160EC /* ShareInbox.swift */; };
+		073BE0A7F189CEEB165C0F74 /* fastText-LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = BE86C59D3EF16E9B23171AAC /* fastText-LICENSE.txt */; };
+		0EEA5A9BA1EA3D80B26B371F /* meter.cc in Sources */ = {isa = PBXBuildFile; fileRef = A858A9713C6279C2833B8001 /* meter.cc */; settings = {COMPILER_FLAGS = "-include cstdint -fexceptions"; }; };
+		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		144DB80D78D325EFCDF83825 /* VaultModule.mm in Sources */ = {isa = PBXBuildFile; fileRef = 7825C6E471EAF1A59FB9EEC0 /* VaultModule.mm */; };
+		1620F533374191C908380417 /* AudioDependencies.txt in Resources */ = {isa = PBXBuildFile; fileRef = 4A6CAB07DA0DB3914755B4DC /* AudioDependencies.txt */; };
+		17CA21E30A8FFCB9D0FC1E35 /* ReactNativeHeaders in Frameworks */ = {isa = PBXBuildFile; productRef = 920F69A9DF98D37C8308D020 /* ReactNativeHeaders */; };
+		17D1F2B7B5E99482C2236B4C /* matrix.cc in Sources */ = {isa = PBXBuildFile; fileRef = 76125B8B0737F16C6FDF0FEB /* matrix.cc */; settings = {COMPILER_FLAGS = "-include cstdint -fexceptions"; }; };
+		186DA6BB6EC09AA096AFF4BC /* CheckStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DE087A72DB185D3BEE5804A /* CheckStore.swift */; };
+		1BEB0B44B2A83C58FF865FA1 /* productquantizer.cc in Sources */ = {isa = PBXBuildFile; fileRef = 50858ABECE77373E181FEEF6 /* productquantizer.cc */; settings = {COMPILER_FLAGS = "-include cstdint -fexceptions"; }; };
+		21516F7CB7CEF669B6566719 /* audio.json in Resources */ = {isa = PBXBuildFile; fileRef = 1B8E9DB57F9790FE2238437A /* audio.json */; };
+		24CA2DF6E79ECCEA64634F10 /* ShareViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 799046EF310620BC1AE0E531 /* ShareViewController.swift */; };
+		2594582CA4210D923F7700BF /* dictionary.cc in Sources */ = {isa = PBXBuildFile; fileRef = 1B1C77CCA1DD3E8A36215E06 /* dictionary.cc */; settings = {COMPILER_FLAGS = "-include cstdint -fexceptions"; }; };
+		26D2056095EA611E9790048C /* AntinexAudio.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = E4BB5E62C5DE61D65CA43893 /* AntinexAudio.xcframework */; };
+		26E8E9C0B45FA37F40308DC5 /* vector.cc in Sources */ = {isa = PBXBuildFile; fileRef = EDEC4DD7856C6245D9D50824 /* vector.cc */; settings = {COMPILER_FLAGS = "-include cstdint -fexceptions"; }; };
+		292180C92D5C1E45FA7B0549 /* CaseReview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9886E29DF2BDA25DC002C270 /* CaseReview.swift */; };
+		3DCC0823ADEFF477853FD9EC /* fasttext.cc in Sources */ = {isa = PBXBuildFile; fileRef = 5FDFF31797398D18F2F6A0D2 /* fasttext.cc */; settings = {COMPILER_FLAGS = "-include cstdint -fexceptions"; }; };
+		3F1E298E4A2D7CA403A328B5 /* ReactCodegen in Frameworks */ = {isa = PBXBuildFile; productRef = 947DD5EF3BE079FB7F5AFF87 /* ReactCodegen */; };
+		47E152C725115221CFA525E1 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 581CBB3E4FCA5DE6A0E84546 /* Localizable.strings */; };
+		4E15E9170715FD4B97F47022 /* VaultDisk.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14601209C8948548C2024C22 /* VaultDisk.swift */; };
+		50A8621D202A6CFB97E2C1B5 /* ReactAppDependencyProvider in Frameworks */ = {isa = PBXBuildFile; productRef = F3857EDDA38AFC0011322D6D /* ReactAppDependencyProvider */; };
+		5C25C9E77070C45509B72245 /* loss.cc in Sources */ = {isa = PBXBuildFile; fileRef = E03461C09B98D0032DF13E45 /* loss.cc */; settings = {COMPILER_FLAGS = "-include cstdint -fexceptions"; }; };
+		5DBC5EAA8DFA470FC784417B /* args.cc in Sources */ = {isa = PBXBuildFile; fileRef = F12744D79F8F85DC8E81B8AF /* args.cc */; settings = {COMPILER_FLAGS = "-include cstdint -fexceptions"; }; };
+		69A7AB74931112BD2779B631 /* ReactNativeDependenciesHeaders in Frameworks */ = {isa = PBXBuildFile; productRef = 8332BE36B9C49BD2E49347C1 /* ReactNativeDependenciesHeaders */; };
+		6C33F1CD2B563AB3AAEE02A8 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1487514DD62BA28620B95D80 /* Foundation.framework */; };
+		70F461F84E7191C13101C359 /* TextClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93D6D0C2F2380A06D7212181 /* TextClassifier.swift */; };
+		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
+		761780EF2CA45674006654EF /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EE2CA45674006654EF /* SceneDelegate.swift */; };
+		7FB8923AD976AD3ABD6B91B8 /* LocalAssistant.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D13F0F91776416D9ECE8AC5 /* LocalAssistant.swift */; };
+		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		83C08C3638335B6721253074 /* ShareExtensionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA2F85CD0507107E68910A27 /* ShareExtensionTests.swift */; };
+		853A67C0B4BB232CA3F57537 /* ShareInbox.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11F5208707A25612A7C160EC /* ShareInbox.swift */; };
+		85875E1F937A6A5BA6EAA47F /* review.json in Resources */ = {isa = PBXBuildFile; fileRef = B9895597B4D753BB578DF194 /* review.json */; };
+		8AB92005594FEFEB8E189261 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1487514DD62BA28620B95D80 /* Foundation.framework */; };
+		94F7C9B714A718310DA6BE9C /* ReactHeaders in Frameworks */ = {isa = PBXBuildFile; productRef = 512EBECF5434FD7A6AF7C967 /* ReactHeaders */; };
+		9CC0C85EC10D088955132BEE /* utils.cc in Sources */ = {isa = PBXBuildFile; fileRef = 4E2D94174C15C82CDE299B2B /* utils.cc */; settings = {COMPILER_FLAGS = "-include cstdint -fexceptions"; }; };
+		9EFE0B9D2221AC95E30ED672 /* quantmatrix.cc in Sources */ = {isa = PBXBuildFile; fileRef = 823FBA64FC8FA0647859D1FC /* quantmatrix.cc */; settings = {COMPILER_FLAGS = "-include cstdint -fexceptions"; }; };
+		A1132665D62460F6DD6F61F4 /* AudioClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B48BB5DFC50114939399254 /* AudioClassifier.swift */; };
+		A3B43C5534E043AC9F0143C1 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
+		A3B43C5534E043AC9F0143C2 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
+		A56873E7D524481784C51124 /* assistant.json in Resources */ = {isa = PBXBuildFile; fileRef = EFA7C8542B206F20F1E88B1C /* assistant.json */; };
+		A8BBB713E4A7B22816250E27 /* LinkChecksModule.mm in Sources */ = {isa = PBXBuildFile; fileRef = 81C10C8909AB0B3256FF0054 /* LinkChecksModule.mm */; };
+		AC72724F660420A3951F57BD /* TextEngine.cc in Sources */ = {isa = PBXBuildFile; fileRef = 9AA14244E9E4A38FBF910E98 /* TextEngine.cc */; settings = {COMPILER_FLAGS = "-include cstdint -fexceptions"; }; };
+		B7BCCDA18014ACA72775A4A7 /* AntinexAssistant.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 25EC93938B47305BE1CA903D /* AntinexAssistant.xcframework */; };
+		B8050A61FBC3D8B3DD2E620C /* links.json in Resources */ = {isa = PBXBuildFile; fileRef = 69E3CC9B2C74B254DFC59AA6 /* links.json */; };
+		BF8C75A24C6DDC3E415B7DF8 /* VaultStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C3850881A7503F7D5FD1A0C /* VaultStore.swift */; };
+		C0C40F52E0A54B7393555436 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = D1E7C9439B052F595D95EC12 /* InfoPlist.strings */; };
+		C0E80B2BC716FB22C93EDA7B /* AASIST-L-NOTICE.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7AE01B284A405320EFFC6EBC /* AASIST-L-NOTICE.txt */; };
+		CBABA69E9A0C4A3DA355FC21 /* text.json in Resources */ = {isa = PBXBuildFile; fileRef = 97AAB8AECFD24E395060C1CE /* text.json */; };
+		D6BD17EA9023C9F39246B71F /* Autolinked in Frameworks */ = {isa = PBXBuildFile; productRef = 3AFDEFB917B01458307FDE0A /* Autolinked */; };
+		DD0851AC26C3256C96F7E4F9 /* aasist-l.onnx in Resources */ = {isa = PBXBuildFile; fileRef = 0EA2C502F9BD2794EB8EBA11 /* aasist-l.onnx */; };
+		E2BA4685AC8E80745C9D94FF /* LinkRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47C0FB691FE355ED1E54D3A3 /* LinkRules.swift */; };
+		E74EF553B74A0D315108F72E /* model.cc in Sources */ = {isa = PBXBuildFile; fileRef = 5DACDF402E8C8EC872CFA62C /* model.cc */; settings = {COMPILER_FLAGS = "-include cstdint -fexceptions"; }; };
+		E99352D5E33D7EB2C401311C /* AASIST-L-LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = 17192A036048CEB29B163F96 /* AASIST-L-LICENSE.txt */; };
+		EE020C50338A265DFA1BD85B /* AntinexShareExtension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = EB7F07FF471A4E131A791D99 /* AntinexShareExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		F418C890227D6DB96FC1E577 /* antinex.ftz in Resources */ = {isa = PBXBuildFile; fileRef = D6B614BE2088711AFE9F3D1D /* antinex.ftz */; };
+		F5831B80B65859BF96CAA342 /* densematrix.cc in Sources */ = {isa = PBXBuildFile; fileRef = 85A6538E979EEE9B4888F486 /* densematrix.cc */; settings = {COMPILER_FLAGS = "-include cstdint -fexceptions"; }; };
+		F7F019B937125CCA13E92FB7 /* onnxruntime.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = A1FC338717D395CC54C0A1B4 /* onnxruntime.xcframework */; };
+		F8B70D8B99F26434C39B4367 /* LFM-LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = 59297E5749C62B52C2795D06 /* LFM-LICENSE.txt */; };
+		FD843E3F367E0ECE00263559 /* llama-LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = 203F24A08F8A2656E0A16147 /* llama-LICENSE.txt */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2901E79D82905362995E931A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83CBB9F71A601CBA00E9B192 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 13B07F861A680F5B00A75B9A;
+			remoteInfo = Antinex;
+		};
+		8393E299794D42B6FE092D29 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83CBB9F71A601CBA00E9B192 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AB7359B15D5156EC524D70AB;
+			remoteInfo = AntinexShareExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		67CB0886002F758B92BCB594 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				EE020C50338A265DFA1BD85B /* AntinexShareExtension.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		074F3370C5D61C114F081477 /* ReactNativeSPM.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = ReactNativeSPM.xcconfig; path = ReactNativeSPM/ReactNativeSPM.xcconfig; sourceTree = SOURCE_ROOT; };
+		0EA2C502F9BD2794EB8EBA11 /* aasist-l.onnx */ = {isa = PBXFileReference; includeInIndex = 1; name = "aasist-l.onnx"; path = "../../shared/models/aasist-l.onnx"; sourceTree = "<group>"; };
+		11F5208707A25612A7C160EC /* ShareInbox.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ShareInbox.swift; sourceTree = "<group>"; };
+		123F10C3F5223614B1612667 /* es */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = es; path = Antinex/es.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		13B07F961A680F5B00A75B9A /* Antinex.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Antinex.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = Antinex/Images.xcassets; sourceTree = "<group>"; };
+		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = Antinex/Info.plist; sourceTree = "<group>"; };
+		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = Antinex/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		14601209C8948548C2024C22 /* VaultDisk.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = VaultDisk.swift; path = Antinex/Storage/VaultDisk.swift; sourceTree = "<group>"; };
+		1487514DD62BA28620B95D80 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		17192A036048CEB29B163F96 /* AASIST-L-LICENSE.txt */ = {isa = PBXFileReference; includeInIndex = 1; name = "AASIST-L-LICENSE.txt"; path = "../../shared/models/AASIST-L-LICENSE.txt"; sourceTree = "<group>"; };
+		1AAAE90A5D46CFF42F47B8CC /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		1B1C77CCA1DD3E8A36215E06 /* dictionary.cc */ = {isa = PBXFileReference; includeInIndex = 1; name = dictionary.cc; path = ../../third_party/fasttext/src/dictionary.cc; sourceTree = "<group>"; };
+		1B48BB5DFC50114939399254 /* AudioClassifier.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AudioClassifier.swift; path = Antinex/Engine/AudioClassifier.swift; sourceTree = "<group>"; };
+		1B8E9DB57F9790FE2238437A /* audio.json */ = {isa = PBXFileReference; includeInIndex = 1; name = audio.json; path = ../../shared/models/audio.json; sourceTree = "<group>"; };
+		203F24A08F8A2656E0A16147 /* llama-LICENSE.txt */ = {isa = PBXFileReference; includeInIndex = 1; name = "llama-LICENSE.txt"; path = "../../shared/models/llama-LICENSE.txt"; sourceTree = "<group>"; };
+		22B2D4974E25B94F16B99554 /* en */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = en; path = Antinex/en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		25EC93938B47305BE1CA903D /* AntinexAssistant.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = AntinexAssistant.xcframework; path = ../../third_party/assistant/AntinexAssistant.xcframework; sourceTree = "<group>"; };
+		2D13F0F91776416D9ECE8AC5 /* LocalAssistant.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LocalAssistant.swift; path = Antinex/Engine/LocalAssistant.swift; sourceTree = "<group>"; };
+		3C3850881A7503F7D5FD1A0C /* VaultStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = VaultStore.swift; path = Antinex/Storage/VaultStore.swift; sourceTree = "<group>"; };
+		47C0FB691FE355ED1E54D3A3 /* LinkRules.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LinkRules.swift; path = Antinex/Engine/LinkRules.swift; sourceTree = "<group>"; };
+		4A6CAB07DA0DB3914755B4DC /* AudioDependencies.txt */ = {isa = PBXFileReference; includeInIndex = 1; name = AudioDependencies.txt; path = ../../shared/models/AudioDependencies.txt; sourceTree = "<group>"; };
+		4E2D94174C15C82CDE299B2B /* utils.cc */ = {isa = PBXFileReference; includeInIndex = 1; name = utils.cc; path = ../../third_party/fasttext/src/utils.cc; sourceTree = "<group>"; };
+		50858ABECE77373E181FEEF6 /* productquantizer.cc */ = {isa = PBXFileReference; includeInIndex = 1; name = productquantizer.cc; path = ../../third_party/fasttext/src/productquantizer.cc; sourceTree = "<group>"; };
+		586CFBD6CAA961309D62BC70 /* en */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		59297E5749C62B52C2795D06 /* LFM-LICENSE.txt */ = {isa = PBXFileReference; includeInIndex = 1; name = "LFM-LICENSE.txt"; path = "../../shared/models/LFM-LICENSE.txt"; sourceTree = "<group>"; };
+		5DACDF402E8C8EC872CFA62C /* model.cc */ = {isa = PBXFileReference; includeInIndex = 1; name = model.cc; path = ../../third_party/fasttext/src/model.cc; sourceTree = "<group>"; };
+		5FDFF31797398D18F2F6A0D2 /* fasttext.cc */ = {isa = PBXFileReference; includeInIndex = 1; name = fasttext.cc; path = ../../third_party/fasttext/src/fasttext.cc; sourceTree = "<group>"; };
+		69E3CC9B2C74B254DFC59AA6 /* links.json */ = {isa = PBXFileReference; includeInIndex = 1; name = links.json; path = ../../shared/rules/links.json; sourceTree = "<group>"; };
+		6DE087A72DB185D3BEE5804A /* CheckStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CheckStore.swift; path = Antinex/Storage/CheckStore.swift; sourceTree = "<group>"; };
+		76125B8B0737F16C6FDF0FEB /* matrix.cc */ = {isa = PBXFileReference; includeInIndex = 1; name = matrix.cc; path = ../../third_party/fasttext/src/matrix.cc; sourceTree = "<group>"; };
+		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = Antinex/AppDelegate.swift; sourceTree = "<group>"; };
+		761780EE2CA45674006654EF /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SceneDelegate.swift; path = Antinex/SceneDelegate.swift; sourceTree = "<group>"; };
+		7825C6E471EAF1A59FB9EEC0 /* VaultModule.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = VaultModule.mm; path = Antinex/Bridge/VaultModule.mm; sourceTree = "<group>"; };
+		799046EF310620BC1AE0E531 /* ShareViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ShareViewController.swift; sourceTree = "<group>"; };
+		7AE01B284A405320EFFC6EBC /* AASIST-L-NOTICE.txt */ = {isa = PBXFileReference; includeInIndex = 1; name = "AASIST-L-NOTICE.txt"; path = "../../shared/models/AASIST-L-NOTICE.txt"; sourceTree = "<group>"; };
+		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = Antinex/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		81C10C8909AB0B3256FF0054 /* LinkChecksModule.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = LinkChecksModule.mm; path = Antinex/Bridge/LinkChecksModule.mm; sourceTree = "<group>"; };
+		823FBA64FC8FA0647859D1FC /* quantmatrix.cc */ = {isa = PBXFileReference; includeInIndex = 1; name = quantmatrix.cc; path = ../../third_party/fasttext/src/quantmatrix.cc; sourceTree = "<group>"; };
+		85A6538E979EEE9B4888F486 /* densematrix.cc */ = {isa = PBXFileReference; includeInIndex = 1; name = densematrix.cc; path = ../../third_party/fasttext/src/densematrix.cc; sourceTree = "<group>"; };
+		923A1835E1CC30B4E95D12B6 /* ShareInbox.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = ShareInbox.entitlements; sourceTree = "<group>"; };
+		93D6D0C2F2380A06D7212181 /* TextClassifier.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TextClassifier.swift; path = Antinex/Engine/TextClassifier.swift; sourceTree = "<group>"; };
+		97AAB8AECFD24E395060C1CE /* text.json */ = {isa = PBXFileReference; includeInIndex = 1; name = text.json; path = ../../shared/models/text.json; sourceTree = "<group>"; };
+		9886E29DF2BDA25DC002C270 /* CaseReview.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CaseReview.swift; path = Antinex/Engine/CaseReview.swift; sourceTree = "<group>"; };
+		9AA14244E9E4A38FBF910E98 /* TextEngine.cc */ = {isa = PBXFileReference; includeInIndex = 1; name = TextEngine.cc; path = ../../shared/text/TextEngine.cc; sourceTree = "<group>"; };
+		A1FC338717D395CC54C0A1B4 /* onnxruntime.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = onnxruntime.xcframework; path = ../../third_party/audio/onnxruntime.xcframework; sourceTree = "<group>"; };
+		A5B2FA0ED79904E638ED2576 /* Antinex-Bridging.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "Antinex-Bridging.h"; path = "Antinex/Bridge/Antinex-Bridging.h"; sourceTree = "<group>"; };
+		A858A9713C6279C2833B8001 /* meter.cc */ = {isa = PBXFileReference; includeInIndex = 1; name = meter.cc; path = ../../third_party/fasttext/src/meter.cc; sourceTree = "<group>"; };
+		B9895597B4D753BB578DF194 /* review.json */ = {isa = PBXFileReference; includeInIndex = 1; name = review.json; path = ../../shared/contracts/review.json; sourceTree = "<group>"; };
+		BE86C59D3EF16E9B23171AAC /* fastText-LICENSE.txt */ = {isa = PBXFileReference; includeInIndex = 1; name = "fastText-LICENSE.txt"; path = "../../shared/models/fastText-LICENSE.txt"; sourceTree = "<group>"; };
+		CDB871A940959BCA400F60DB /* es */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/Localizable.strings; sourceTree = "<group>"; };
+		D6B614BE2088711AFE9F3D1D /* antinex.ftz */ = {isa = PBXFileReference; includeInIndex = 1; name = antinex.ftz; path = ../../shared/models/antinex.ftz; sourceTree = "<group>"; };
+		E03461C09B98D0032DF13E45 /* loss.cc */ = {isa = PBXFileReference; includeInIndex = 1; name = loss.cc; path = ../../third_party/fasttext/src/loss.cc; sourceTree = "<group>"; };
+		E4BB5E62C5DE61D65CA43893 /* AntinexAudio.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = AntinexAudio.xcframework; path = ../../third_party/audio/AntinexAudio.xcframework; sourceTree = "<group>"; };
+		EA2F85CD0507107E68910A27 /* ShareExtensionTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ShareExtensionTests.swift; sourceTree = "<group>"; };
+		EB7F07FF471A4E131A791D99 /* AntinexShareExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = AntinexShareExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		ECD2AF925A42418494B36E7B /* AntinexH0UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AntinexH0UITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EDEC4DD7856C6245D9D50824 /* vector.cc */ = {isa = PBXFileReference; includeInIndex = 1; name = vector.cc; path = ../../third_party/fasttext/src/vector.cc; sourceTree = "<group>"; };
+		EFA7C8542B206F20F1E88B1C /* assistant.json */ = {isa = PBXFileReference; includeInIndex = 1; name = assistant.json; path = ../../shared/models/assistant.json; sourceTree = "<group>"; };
+		F12744D79F8F85DC8E81B8AF /* args.cc */ = {isa = PBXFileReference; includeInIndex = 1; name = args.cc; path = ../../third_party/fasttext/src/args.cc; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0C357DBAAC54FCC22CA92F37 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8AB92005594FEFEB8E189261 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		13B07F8C1A680F5B00A75B9A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				94F7C9B714A718310DA6BE9C /* ReactHeaders in Frameworks */,
+				17CA21E30A8FFCB9D0FC1E35 /* ReactNativeHeaders in Frameworks */,
+				69A7AB74931112BD2779B631 /* ReactNativeDependenciesHeaders in Frameworks */,
+				D6BD17EA9023C9F39246B71F /* Autolinked in Frameworks */,
+				3F1E298E4A2D7CA403A328B5 /* ReactCodegen in Frameworks */,
+				50A8621D202A6CFB97E2C1B5 /* ReactAppDependencyProvider in Frameworks */,
+				26D2056095EA611E9790048C /* AntinexAudio.xcframework in Frameworks */,
+				F7F019B937125CCA13E92FB7 /* onnxruntime.xcframework in Frameworks */,
+				B7BCCDA18014ACA72775A4A7 /* AntinexAssistant.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		779E55255D612BDF660A2435 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6C33F1CD2B563AB3AAEE02A8 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0FE8376D862B5910478FA663 /* Voice */ = {
+			isa = PBXGroup;
+			children = (
+				E4BB5E62C5DE61D65CA43893 /* AntinexAudio.xcframework */,
+				A1FC338717D395CC54C0A1B4 /* onnxruntime.xcframework */,
+				1B48BB5DFC50114939399254 /* AudioClassifier.swift */,
+				A5B2FA0ED79904E638ED2576 /* Antinex-Bridging.h */,
+				1B8E9DB57F9790FE2238437A /* audio.json */,
+				0EA2C502F9BD2794EB8EBA11 /* aasist-l.onnx */,
+				17192A036048CEB29B163F96 /* AASIST-L-LICENSE.txt */,
+				7AE01B284A405320EFFC6EBC /* AASIST-L-NOTICE.txt */,
+				4A6CAB07DA0DB3914755B4DC /* AudioDependencies.txt */,
+			);
+			name = Voice;
+			sourceTree = "<group>";
+		};
+		13B07FAE1A68108700A75B9A /* Antinex */ = {
+			isa = PBXGroup;
+			children = (
+				13B07FB51A68108700A75B9A /* Images.xcassets */,
+				761780EC2CA45674006654EE /* AppDelegate.swift */,
+				761780EE2CA45674006654EF /* SceneDelegate.swift */,
+				13B07FB61A68108700A75B9A /* Info.plist */,
+				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
+				13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */,
+				47C0FB691FE355ED1E54D3A3 /* LinkRules.swift */,
+				6DE087A72DB185D3BEE5804A /* CheckStore.swift */,
+				81C10C8909AB0B3256FF0054 /* LinkChecksModule.mm */,
+				69E3CC9B2C74B254DFC59AA6 /* links.json */,
+				14601209C8948548C2024C22 /* VaultDisk.swift */,
+				3C3850881A7503F7D5FD1A0C /* VaultStore.swift */,
+				7825C6E471EAF1A59FB9EEC0 /* VaultModule.mm */,
+				D1E7C9439B052F595D95EC12 /* InfoPlist.strings */,
+			);
+			name = Antinex;
+			sourceTree = "<group>";
+		};
+		2D16E6871FA4F8E400B85C8A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				78E7F67E9BACB85BA79EA982 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		320F1FAE0E3CB7DC50FAD145 /* ShareExtension */ = {
+			isa = PBXGroup;
+			children = (
+				799046EF310620BC1AE0E531 /* ShareViewController.swift */,
+				1AAAE90A5D46CFF42F47B8CC /* Info.plist */,
+				581CBB3E4FCA5DE6A0E84546 /* Localizable.strings */,
+			);
+			name = ShareExtension;
+			path = ShareExtension;
+			sourceTree = "<group>";
+		};
+		6D48B2ED9621BA95BCE7A4E9 /* SharedImport */ = {
+			isa = PBXGroup;
+			children = (
+				11F5208707A25612A7C160EC /* ShareInbox.swift */,
+				923A1835E1CC30B4E95D12B6 /* ShareInbox.entitlements */,
+			);
+			name = SharedImport;
+			path = SharedImport;
+			sourceTree = "<group>";
+		};
+		78E7F67E9BACB85BA79EA982 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				1487514DD62BA28620B95D80 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		7E4B5DD7A7E2724F34B01B0A /* Text inference */ = {
+			isa = PBXGroup;
+			children = (
+				F12744D79F8F85DC8E81B8AF /* args.cc */,
+				85A6538E979EEE9B4888F486 /* densematrix.cc */,
+				1B1C77CCA1DD3E8A36215E06 /* dictionary.cc */,
+				5FDFF31797398D18F2F6A0D2 /* fasttext.cc */,
+				E03461C09B98D0032DF13E45 /* loss.cc */,
+				76125B8B0737F16C6FDF0FEB /* matrix.cc */,
+				A858A9713C6279C2833B8001 /* meter.cc */,
+				5DACDF402E8C8EC872CFA62C /* model.cc */,
+				50858ABECE77373E181FEEF6 /* productquantizer.cc */,
+				823FBA64FC8FA0647859D1FC /* quantmatrix.cc */,
+				4E2D94174C15C82CDE299B2B /* utils.cc */,
+				EDEC4DD7856C6245D9D50824 /* vector.cc */,
+				9AA14244E9E4A38FBF910E98 /* TextEngine.cc */,
+				93D6D0C2F2380A06D7212181 /* TextClassifier.swift */,
+				D6B614BE2088711AFE9F3D1D /* antinex.ftz */,
+				BE86C59D3EF16E9B23171AAC /* fastText-LICENSE.txt */,
+				97AAB8AECFD24E395060C1CE /* text.json */,
+			);
+			name = "Text inference";
+			sourceTree = "<group>";
+		};
+		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Libraries;
+			sourceTree = "<group>";
+		};
+		83CBB9F61A601CBA00E9B192 = {
+			isa = PBXGroup;
+			children = (
+				13B07FAE1A68108700A75B9A /* Antinex */,
+				832341AE1AAA6A7D00B99B32 /* Libraries */,
+				83CBBA001A601CBA00E9B192 /* Products */,
+				2D16E6871FA4F8E400B85C8A /* Frameworks */,
+				6D48B2ED9621BA95BCE7A4E9 /* SharedImport */,
+				320F1FAE0E3CB7DC50FAD145 /* ShareExtension */,
+				CD9FDBCE7A1F129D0547ECD0 /* H0 UI Tests */,
+				074F3370C5D61C114F081477 /* ReactNativeSPM.xcconfig */,
+				7E4B5DD7A7E2724F34B01B0A /* Text inference */,
+				0FE8376D862B5910478FA663 /* Voice */,
+				CC2B4087786A54C808918D15 /* Local assistance */,
+				E912EC8677E4118E0527C2B4 /* Case review */,
+			);
+			indentWidth = 2;
+			sourceTree = "<group>";
+			tabWidth = 2;
+			usesTabs = 0;
+		};
+		83CBBA001A601CBA00E9B192 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				13B07F961A680F5B00A75B9A /* Antinex.app */,
+				EB7F07FF471A4E131A791D99 /* AntinexShareExtension.appex */,
+				ECD2AF925A42418494B36E7B /* AntinexH0UITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CC2B4087786A54C808918D15 /* Local assistance */ = {
+			isa = PBXGroup;
+			children = (
+				25EC93938B47305BE1CA903D /* AntinexAssistant.xcframework */,
+				2D13F0F91776416D9ECE8AC5 /* LocalAssistant.swift */,
+				EFA7C8542B206F20F1E88B1C /* assistant.json */,
+				59297E5749C62B52C2795D06 /* LFM-LICENSE.txt */,
+				203F24A08F8A2656E0A16147 /* llama-LICENSE.txt */,
+			);
+			name = "Local assistance";
+			sourceTree = "<group>";
+		};
+		CD9FDBCE7A1F129D0547ECD0 /* H0 UI Tests */ = {
+			isa = PBXGroup;
+			children = (
+				EA2F85CD0507107E68910A27 /* ShareExtensionTests.swift */,
+			);
+			name = "H0 UI Tests";
+			path = ../e2e/ios;
+			sourceTree = "<group>";
+		};
+		E912EC8677E4118E0527C2B4 /* Case review */ = {
+			isa = PBXGroup;
+			children = (
+				9886E29DF2BDA25DC002C270 /* CaseReview.swift */,
+				B9895597B4D753BB578DF194 /* review.json */,
+			);
+			name = "Case review";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		13B07F861A680F5B00A75B9A /* Antinex */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "Antinex" */;
+			buildPhases = (
+				658A88AFBFD620F8BC6F91BA /* Sync SPM Autolinking */,
+				13B07F871A680F5B00A75B9A /* Sources */,
+				13B07F8C1A680F5B00A75B9A /* Frameworks */,
+				B174F870C259554596A4373B /* Embed React Native Flavored Frameworks */,
+				13B07F8E1A680F5B00A75B9A /* Resources */,
+				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
+				67CB0886002F758B92BCB594 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				75D9A1C44E32B3A6DBE47963 /* PBXTargetDependency */,
+			);
+			name = Antinex;
+			packageProductDependencies = (
+				512EBECF5434FD7A6AF7C967 /* ReactHeaders */,
+				920F69A9DF98D37C8308D020 /* ReactNativeHeaders */,
+				8332BE36B9C49BD2E49347C1 /* ReactNativeDependenciesHeaders */,
+				3AFDEFB917B01458307FDE0A /* Autolinked */,
+				947DD5EF3BE079FB7F5AFF87 /* ReactCodegen */,
+				F3857EDDA38AFC0011322D6D /* ReactAppDependencyProvider */,
+			);
+			productName = Antinex;
+			productReference = 13B07F961A680F5B00A75B9A /* Antinex.app */;
+			productType = "com.apple.product-type.application";
+		};
+		23D680442DA00BDF940B21A0 /* AntinexH0UITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 30CD83EC85AA9E8617B1EC35 /* Build configuration list for PBXNativeTarget "AntinexH0UITests" */;
+			buildPhases = (
+				7C5101AAB527D72CBC06DB99 /* Sources */,
+				779E55255D612BDF660A2435 /* Frameworks */,
+				F5D2472C07BDEAD10E7BE75C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8230948A48C7C99CAD6060EA /* PBXTargetDependency */,
+			);
+			name = AntinexH0UITests;
+			productName = AntinexH0UITests;
+			productReference = ECD2AF925A42418494B36E7B /* AntinexH0UITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		AB7359B15D5156EC524D70AB /* AntinexShareExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 84C7735B7394A82228373C06 /* Build configuration list for PBXNativeTarget "AntinexShareExtension" */;
+			buildPhases = (
+				BAF1308CBB6574360EC80FA4 /* Sources */,
+				0C357DBAAC54FCC22CA92F37 /* Frameworks */,
+				CB0CB385B24661BBC3155C72 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AntinexShareExtension;
+			productName = AntinexShareExtension;
+			productReference = EB7F07FF471A4E131A791D99 /* AntinexShareExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		83CBB9F71A601CBA00E9B192 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1210;
+				TargetAttributes = {
+					13B07F861A680F5B00A75B9A = {
+						LastSwiftMigration = 1120;
+					};
+					23D680442DA00BDF940B21A0 = {
+						TestTargetID = 13B07F861A680F5B00A75B9A;
+					};
+				};
+			};
+			buildConfigurationList = 83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "Antinex" */;
+			compatibilityVersion = "Xcode 12.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				es,
+			);
+			mainGroup = 83CBB9F61A601CBA00E9B192;
+			packageReferences = (
+				27BDE9D743CB351F53154525 /* XCLocalSwiftPackageReference "xcframeworks" */,
+				C2FECF1430FDAAE3BF355839 /* XCLocalSwiftPackageReference "autolinking" */,
+				A700952B9A737913514EB28F /* XCLocalSwiftPackageReference "ios" */,
+			);
+			productRefGroup = 83CBBA001A601CBA00E9B192 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				13B07F861A680F5B00A75B9A /* Antinex */,
+				AB7359B15D5156EC524D70AB /* AntinexShareExtension */,
+				23D680442DA00BDF940B21A0 /* AntinexH0UITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		13B07F8E1A680F5B00A75B9A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
+				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				B8050A61FBC3D8B3DD2E620C /* links.json in Resources */,
+				A3B43C5534E043AC9F0143C1 /* PrivacyInfo.xcprivacy in Resources */,
+				C0C40F52E0A54B7393555436 /* InfoPlist.strings in Resources */,
+				F418C890227D6DB96FC1E577 /* antinex.ftz in Resources */,
+				073BE0A7F189CEEB165C0F74 /* fastText-LICENSE.txt in Resources */,
+				CBABA69E9A0C4A3DA355FC21 /* text.json in Resources */,
+				21516F7CB7CEF669B6566719 /* audio.json in Resources */,
+				DD0851AC26C3256C96F7E4F9 /* aasist-l.onnx in Resources */,
+				E99352D5E33D7EB2C401311C /* AASIST-L-LICENSE.txt in Resources */,
+				C0E80B2BC716FB22C93EDA7B /* AASIST-L-NOTICE.txt in Resources */,
+				1620F533374191C908380417 /* AudioDependencies.txt in Resources */,
+				A56873E7D524481784C51124 /* assistant.json in Resources */,
+				F8B70D8B99F26434C39B4367 /* LFM-LICENSE.txt in Resources */,
+				FD843E3F367E0ECE00263559 /* llama-LICENSE.txt in Resources */,
+				85875E1F937A6A5BA6EAA47F /* review.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB0CB385B24661BBC3155C72 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				47E152C725115221CFA525E1 /* Localizable.strings in Resources */,
+				A3B43C5534E043AC9F0143C2 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F5D2472C07BDEAD10E7BE75C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/.xcode.env.local",
+				"$(SRCROOT)/.xcode.env",
+			);
+			name = "Bundle React Native code and images";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\n\nWITH_ENVIRONMENT=\"$REACT_NATIVE_PATH/scripts/xcode/with-environment.sh\"\nREACT_NATIVE_XCODE=\"$REACT_NATIVE_PATH/scripts/react-native-xcode.sh\"\n\n/bin/sh -c \"\\\"$WITH_ENVIRONMENT\\\" \\\"$REACT_NATIVE_XCODE\\\"\"\n";
+		};
+		658A88AFBFD620F8BC6F91BA /* Sync SPM Autolinking */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Sync SPM Autolinking";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/bash;
+			shellScript = "SCRIPT=\"$SRCROOT/ReactNativeSPM/Scripts/sync-autolinking.sh\"\nif [ ! -f \"$SCRIPT\" ]; then\n  echo \"error: $SCRIPT is missing. Run 'npx react-native spm update' to generate it.\"\n  exit 1\nfi\nexec /bin/bash \"$SCRIPT\"";
+		};
+		B174F870C259554596A4373B /* Embed React Native Flavored Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/build/xcframeworks/.artifact-stamp",
+				"$(SRCROOT)/ReactNativeSPM/Scripts/embed-flavored-frameworks.sh",
+				"$(RN_SPM_REACT_FRAMEWORK)",
+				"$(RN_SPM_REACT_NATIVE_DEPENDENCIES_FRAMEWORK)",
+				"$(RN_SPM_HERMES_FRAMEWORK)",
+			);
+			name = "Embed React Native Flavored Frameworks";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(TARGET_BUILD_DIR)/$(FRAMEWORKS_FOLDER_PATH)/React.framework",
+				"$(TARGET_BUILD_DIR)/$(FRAMEWORKS_FOLDER_PATH)/ReactNativeDependencies.framework",
+				"$(TARGET_BUILD_DIR)/$(FRAMEWORKS_FOLDER_PATH)/hermesvm.framework",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/bash;
+			shellScript = "SCRIPT=\"$SRCROOT/ReactNativeSPM/Scripts/embed-flavored-frameworks.sh\"\nif [ ! -f \"$SCRIPT\" ]; then\n  echo \"error: $SCRIPT is missing. Run 'npx react-native spm update' to generate it.\"\n  exit 1\nfi\nexec /bin/bash \"$SCRIPT\"";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		13B07F871A680F5B00A75B9A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				761780ED2CA45674006654EE /* AppDelegate.swift in Sources */,
+				761780EF2CA45674006654EF /* SceneDelegate.swift in Sources */,
+				06CBA9AF87912F87CB28A3A8 /* ShareInbox.swift in Sources */,
+				E2BA4685AC8E80745C9D94FF /* LinkRules.swift in Sources */,
+				186DA6BB6EC09AA096AFF4BC /* CheckStore.swift in Sources */,
+				A8BBB713E4A7B22816250E27 /* LinkChecksModule.mm in Sources */,
+				4E15E9170715FD4B97F47022 /* VaultDisk.swift in Sources */,
+				BF8C75A24C6DDC3E415B7DF8 /* VaultStore.swift in Sources */,
+				144DB80D78D325EFCDF83825 /* VaultModule.mm in Sources */,
+				5DBC5EAA8DFA470FC784417B /* args.cc in Sources */,
+				F5831B80B65859BF96CAA342 /* densematrix.cc in Sources */,
+				2594582CA4210D923F7700BF /* dictionary.cc in Sources */,
+				3DCC0823ADEFF477853FD9EC /* fasttext.cc in Sources */,
+				5C25C9E77070C45509B72245 /* loss.cc in Sources */,
+				17D1F2B7B5E99482C2236B4C /* matrix.cc in Sources */,
+				0EEA5A9BA1EA3D80B26B371F /* meter.cc in Sources */,
+				E74EF553B74A0D315108F72E /* model.cc in Sources */,
+				1BEB0B44B2A83C58FF865FA1 /* productquantizer.cc in Sources */,
+				9EFE0B9D2221AC95E30ED672 /* quantmatrix.cc in Sources */,
+				9CC0C85EC10D088955132BEE /* utils.cc in Sources */,
+				26E8E9C0B45FA37F40308DC5 /* vector.cc in Sources */,
+				AC72724F660420A3951F57BD /* TextEngine.cc in Sources */,
+				70F461F84E7191C13101C359 /* TextClassifier.swift in Sources */,
+				A1132665D62460F6DD6F61F4 /* AudioClassifier.swift in Sources */,
+				7FB8923AD976AD3ABD6B91B8 /* LocalAssistant.swift in Sources */,
+				292180C92D5C1E45FA7B0549 /* CaseReview.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7C5101AAB527D72CBC06DB99 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83C08C3638335B6721253074 /* ShareExtensionTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BAF1308CBB6574360EC80FA4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				24CA2DF6E79ECCEA64634F10 /* ShareViewController.swift in Sources */,
+				853A67C0B4BB232CA3F57537 /* ShareInbox.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		75D9A1C44E32B3A6DBE47963 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AntinexShareExtension;
+			target = AB7359B15D5156EC524D70AB /* AntinexShareExtension */;
+			targetProxy = 8393E299794D42B6FE092D29 /* PBXContainerItemProxy */;
+		};
+		8230948A48C7C99CAD6060EA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Antinex;
+			target = 13B07F861A680F5B00A75B9A /* Antinex */;
+			targetProxy = 2901E79D82905362995E931A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		581CBB3E4FCA5DE6A0E84546 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				586CFBD6CAA961309D62BC70 /* en */,
+				CDB871A940959BCA400F60DB /* es */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		D1E7C9439B052F595D95EC12 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				22B2D4974E25B94F16B99554 /* en */,
+				123F10C3F5223614B1612667 /* es */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		02E03DCA4169C17FB78D93D6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = SharedImport/ShareInbox.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = ShareExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.antinex.ShareExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1328BFFB2700EF288C85E208 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.antinex.H0UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = Antinex;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		13B07F941A680F5B00A75B9A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 074F3370C5D61C114F081477 /* ReactNativeSPM.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = SharedImport/ShareInbox.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = Antinex/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.antinex;
+				PRODUCT_NAME = Antinex;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_OBJC_BRIDGING_HEADER = "Antinex/Bridge/Antinex-Bridging.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		13B07F951A680F5B00A75B9A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 074F3370C5D61C114F081477 /* ReactNativeSPM.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = SharedImport/ShareInbox.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Antinex/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.antinex;
+				PRODUCT_NAME = Antinex;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_OBJC_BRIDGING_HEADER = "Antinex/Bridge/Antinex-Bridging.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		4BD145545B52B8D6A9948D8C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = SharedImport/ShareInbox.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = ShareExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.antinex.ShareExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		7B71BEED33447896172DCBE6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.antinex.H0UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = Antinex;
+			};
+			name = Debug;
+		};
+		83CBBA201A601CBA00E9B192 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "";
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					/usr/lib/swift,
+					"$(inherited)",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"\"$(SDKROOT)/usr/lib/swift\"",
+					"\"$(TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)\"",
+					"\"$(inherited)\"",
+				);
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CPLUSPLUSFLAGS = (
+					"$(OTHER_CFLAGS)",
+					"-DFOLLY_NO_CONFIG",
+					"-DFOLLY_MOBILE=1",
+					"-DFOLLY_USE_LIBCPP=1",
+					"-DFOLLY_CFG_NO_COROUTINES=1",
+					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
+				);
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		83CBBA211A601CBA00E9B192 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "";
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					/usr/lib/swift,
+					"$(inherited)",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"\"$(SDKROOT)/usr/lib/swift\"",
+					"\"$(TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)\"",
+					"\"$(inherited)\"",
+				);
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_CPLUSPLUSFLAGS = (
+					"$(OTHER_CFLAGS)",
+					"-DFOLLY_NO_CONFIG",
+					"-DFOLLY_MOBILE=1",
+					"-DFOLLY_USE_LIBCPP=1",
+					"-DFOLLY_CFG_NO_COROUTINES=1",
+					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
+				);
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "Antinex" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				13B07F941A680F5B00A75B9A /* Debug */,
+				13B07F951A680F5B00A75B9A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		30CD83EC85AA9E8617B1EC35 /* Build configuration list for PBXNativeTarget "AntinexH0UITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1328BFFB2700EF288C85E208 /* Release */,
+				7B71BEED33447896172DCBE6 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "Antinex" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83CBBA201A601CBA00E9B192 /* Debug */,
+				83CBBA211A601CBA00E9B192 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		84C7735B7394A82228373C06 /* Build configuration list for PBXNativeTarget "AntinexShareExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4BD145545B52B8D6A9948D8C /* Release */,
+				02E03DCA4169C17FB78D93D6 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		27BDE9D743CB351F53154525 /* XCLocalSwiftPackageReference "xcframeworks" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = build/xcframeworks;
+		};
+		A700952B9A737913514EB28F /* XCLocalSwiftPackageReference "ios" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = build/generated/ios;
+		};
+		C2FECF1430FDAAE3BF355839 /* XCLocalSwiftPackageReference "autolinking" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = build/generated/autolinking;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3AFDEFB917B01458307FDE0A /* Autolinked */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C2FECF1430FDAAE3BF355839 /* XCLocalSwiftPackageReference "autolinking" */;
+			productName = Autolinked;
+		};
+		512EBECF5434FD7A6AF7C967 /* ReactHeaders */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 27BDE9D743CB351F53154525 /* XCLocalSwiftPackageReference "xcframeworks" */;
+			productName = ReactHeaders;
+		};
+		8332BE36B9C49BD2E49347C1 /* ReactNativeDependenciesHeaders */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 27BDE9D743CB351F53154525 /* XCLocalSwiftPackageReference "xcframeworks" */;
+			productName = ReactNativeDependenciesHeaders;
+		};
+		920F69A9DF98D37C8308D020 /* ReactNativeHeaders */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 27BDE9D743CB351F53154525 /* XCLocalSwiftPackageReference "xcframeworks" */;
+			productName = ReactNativeHeaders;
+		};
+		947DD5EF3BE079FB7F5AFF87 /* ReactCodegen */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A700952B9A737913514EB28F /* XCLocalSwiftPackageReference "ios" */;
+			productName = ReactCodegen;
+		};
+		F3857EDDA38AFC0011322D6D /* ReactAppDependencyProvider */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A700952B9A737913514EB28F /* XCLocalSwiftPackageReference "ios" */;
+			productName = ReactAppDependencyProvider;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 83CBB9F71A601CBA00E9B192 /* Project object */;
+}

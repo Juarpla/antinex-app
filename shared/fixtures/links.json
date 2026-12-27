@@ -1,0 +1,19 @@
+[
+  ["http://example.invalid/h1-private", "http"],
+  ["HTTPS://example.invalid:443/a?b=%20#c", "none"],
+  ["https://bit.ly/xyz", "short"],
+  ["https://notbit.ly", "none"],
+  ["https://account@example.invalid", "userinfo"],
+  ["https://192.0.2.1", "ip"],
+  ["https://xn--bcher-kva.example", "encoded"],
+  ["https://example.invalid/a@b", "none"],
+  ["", null],
+  ["plain text", null],
+  ["file:///tmp/example", null],
+  ["https://a..com", null],
+  ["https://256.1.1.1", null],
+  ["https://example.invalid:65536", null],
+  ["https://example.invalid/a b", null],
+  ["https://example.invalid/%zz", null],
+  ["https://example.invalid\\a", null]
+]

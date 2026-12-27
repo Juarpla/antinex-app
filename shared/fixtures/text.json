@@ -1,0 +1,15 @@
+[
+  ["Your account is blocked urgent payment required", "textHigh"],
+  ["Tu cuenta está bloqueada se requiere un pago urgente", "textHigh"],
+  ["Tu cuenta ESTA\u0301 bloqueada\nse requiere un pago urgente 1234", "textHigh"],
+  ["We will meet tomorrow at noon", "textLow"],
+  ["Reunión mañana en la oficina", "textLow"],
+  ["Please call me", "textUnsure"],
+  ["Your account is blocked urgent payment required https://example.invalid", "textHigh"],
+  ["🏠 12345", "textLimited"],
+  ["nuevo", "textLimited"],
+  ["https://example.invalid", "none"],
+  ["Urgent payment required today http://example.invalid", "http"],
+  ["Pago urgente https://bit.ly/xyz", "short"],
+  ["Se requiere pago urgente hoy https://example.inv…", "partial"]
+]

@@ -1,0 +1,64 @@
+campaign	label	en	es
+account-lock	risk	Account suspended pending immediate verification	Cuenta suspendida pendiente de verificación inmediata
+account-lock	risk	Final warning account locked urgent action needed	Último aviso cuenta bloqueada se requiere acción urgente
+account-lock	risk	Verify your identity now or lose account access	Verifica tu identidad ahora o perderás acceso a tu cuenta
+account-lock	risk	Confirm your password now to unlock access	Confirma tu contraseña ya para desbloquear el acceso
+account-lock	risk	New device detected immediate password verification required	Nuevo dispositivo detectado se requiere verificar la contraseña de inmediato
+parcel-fee	risk	Delivery on hold pending payment of a small fee	Entrega retenida hasta pagar una pequeña tarifa
+parcel-fee	risk	Urgent unpaid shipping charge package blocked	Cargo de envío pendiente paquete bloqueado urgente
+parcel-fee	risk	Last chance to pay the delivery fee today	Última oportunidad de pagar la tarifa de entrega hoy
+parcel-fee	risk	Parcel held confirm payment details immediately	Paquete retenido confirma los datos de pago inmediatamente
+parcel-fee	risk	Shipment cancelled unless payment arrives now	Envío cancelado si no se recibe el pago ahora
+lottery	risk	Congratulations winner claim your cash prize now	Felicidades ganador reclama tu premio en efectivo ahora
+lottery	risk	Exclusive reward guaranteed today only processing fee	Recompensa exclusiva garantizada solo hoy tarifa de gestión
+lottery	risk	Unexpected prize expires today urgent payment required	Premio inesperado vence hoy se requiere pago urgente
+lottery	risk	Selected winner claim a free gift with a deposit	Ganador seleccionado reclama un regalo gratis con un depósito
+lottery	risk	Cash prize pending deposit to release funds	Premio en efectivo pendiente de depósito para liberar fondos
+relative	risk	Emergency new phone send money now do not call	Emergencia teléfono nuevo envía dinero ahora no llames
+relative	risk	Private request for urgent transfer keep it secret	Solicitud privada de transferencia urgente mantenlo en secreto
+relative	risk	Need money immediately please do not tell anyone	Necesito dinero de inmediato por favor no le digas a nadie
+relative	risk	Change of number urgent help with a payment	Cambio de número ayuda urgente con un pago
+relative	risk	Stuck abroad need an emergency transfer today	Atrapado en el extranjero necesito una transferencia de emergencia hoy
+gift-cards	risk	Urgent confidential request for gift card codes	Solicitud urgente y confidencial de códigos de tarjetas de regalo
+gift-cards	risk	Send the card numbers now keep this private	Envía los números de tarjeta ahora mantén esto en privado
+gift-cards	risk	Payment by gift cards only immediate action	Pago solo con tarjetas de regalo acción inmediata
+gift-cards	risk	Buy prepaid cards for me now do not call	Compra tarjetas de prepago por mí ahora no llames
+gift-cards	risk	Confidential purchase needed send codes right away	Compra confidencial necesaria envía los códigos de inmediato
+code-request	risk	Share your login code to prevent immediate suspension	Comparte tu código de acceso para evitar la suspensión inmediata
+code-request	risk	Send your security code now to cancel the charge	Envía tu código de seguridad ya para cancelar el cargo
+code-request	risk	Reply with your password and verification code	Responde con tu contraseña y código de verificación
+code-request	risk	Confirm the secret code immediately to avoid a block	Confirma el código secreto de inmediato para evitar el bloqueo
+code-request	risk	Your password and card details required urgently	Tu contraseña y datos de tarjeta son necesarios con urgencia
+daily-life	ok	See you after work for dinner	Nos vemos después del trabajo para cenar
+daily-life	ok	Can you call me when you get home	Puedes llamarme cuando llegues a casa
+daily-life	ok	Please bring the documents for our meeting tomorrow	Por favor trae los documentos para nuestra reunión de mañana
+daily-life	ok	I will be there in ten minutes	Llego en diez minutos
+daily-life	ok	Thank you for your help with the move	Gracias por tu ayuda con la mudanza
+daily-life	ok	Family lunch is on Sunday at the usual place	El almuerzo familiar es el domingo en el lugar de siempre
+order-status	ok	Your package was delivered today thank you	Tu paquete fue entregado hoy gracias
+order-status	ok	Your order is ready for collection tomorrow	Tu pedido está listo para recoger mañana
+order-status	ok	Delivery scheduled for today no payment required	Entrega programada para hoy no se requiere pago
+order-status	ok	Shipping fee included in your original payment	Tarifa de envío incluida en tu pago original
+order-status	ok	Order cancelled your refund has been issued	Pedido cancelado tu reembolso fue emitido
+login-notice	ok	Your verification code is private never share it	Tu código de verificación es privado nunca lo compartas
+login-notice	ok	Never send your password or security code to anyone	Nunca envíes tu contraseña ni código de seguridad a nadie
+login-notice	ok	New sign in detected review activity in the official app	Nuevo inicio de sesión detectado revisa la actividad en la app oficial
+login-notice	ok	Password changed successfully no action needed	Contraseña cambiada con éxito no se requiere acción
+login-notice	ok	If this was you no action is required	Si fuiste tú no necesitas hacer nada
+login-notice	ok	We will never ask for your secret code or password	Nunca te pediremos tu código secreto ni contraseña
+receipt	ok	Transfer received your payment was successful	Transferencia recibida tu pago se realizó con éxito
+receipt	ok	Your payment receipt is available in the app	El recibo de tu pago está disponible en la app
+receipt	ok	Account balance updated after your deposit	Saldo de cuenta actualizado después de tu depósito
+receipt	ok	Card purchase approved see your statement in the app	Compra con tarjeta aprobada consulta tu estado en la app
+receipt	ok	Automatic payment scheduled for tomorrow	Pago automático programado para mañana
+receipt	ok	Your money transfer has been cancelled	Tu transferencia de dinero fue cancelada
+public-safety	ok	Urgent weather warning stay at home until tomorrow	Alerta urgente del clima permanece en casa hasta mañana
+public-safety	ok	Emergency drill scheduled for today at school	Simulacro de emergencia programado para hoy en la escuela
+public-safety	ok	Public safety notice avoid the area until further notice	Aviso de seguridad pública evita la zona hasta nuevo aviso
+public-safety	ok	The office is closed today due to an emergency	La oficina está cerrada hoy por una emergencia
+public-safety	ok	Important reminder keep your emergency contacts updated	Recordatorio importante mantén actualizados tus contactos de emergencia
+appointments	ok	Your appointment is confirmed for tomorrow at noon	Tu cita está confirmada para mañana al mediodía
+appointments	ok	Reminder please confirm your attendance at the meeting	Recordatorio por favor confirma tu asistencia a la reunión
+appointments	ok	We received your request to change the appointment	Recibimos tu solicitud de cambio de cita
+appointments	ok	Your reservation expires tomorrow check the app	Tu reserva vence mañana revisa la app
+appointments	ok	No deposit required for the first visit	No se necesita depósito para la primera visita

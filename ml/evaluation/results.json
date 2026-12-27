@@ -1,0 +1,153 @@
+{
+  "channel": "synthetic plain text",
+  "training": 126,
+  "test": 80,
+  "source_sha256": {
+    "ml/text/train.tsv": "3baa221c321bfe869e4b4a156a0bc8d3a24f11ab887b9155388168940adea448",
+    "ml/evaluation/heldout.tsv": "e31063137592009109c4e13971a6968dabd0deef521741966b9c7478903fd795"
+  },
+  "train_args": "-epoch 65 -dim 24 -wordNgrams 2 -minn 3 -maxn 5 -bucket 8192 -minCount 1 -lr 0.45 -thread 1 -loss softmax",
+  "quant_args": "-dsub 2 -qnorm -thread 1",
+  "models": {
+    "antinex.bin": {
+      "bytes": 833816,
+      "sha256": "e83fd8cc6340305f4a84ea224a601295a36d8bfdac534de1d3e7bec3a5f316b2",
+      "metrics": {
+        "en": {
+          "detection": {
+            "n": 13,
+            "total": 20,
+            "percent": 65.0,
+            "wilson95": [
+              43.29,
+              81.88
+            ]
+          },
+          "false_positive": {
+            "n": 0,
+            "total": 20,
+            "percent": 0.0,
+            "wilson95": [
+              0,
+              16.11
+            ]
+          },
+          "abstention": {
+            "n": 11,
+            "total": 40,
+            "percent": 27.5,
+            "wilson95": [
+              16.11,
+              42.84
+            ]
+          }
+        },
+        "es": {
+          "detection": {
+            "n": 16,
+            "total": 20,
+            "percent": 80.0,
+            "wilson95": [
+              58.4,
+              91.93
+            ]
+          },
+          "false_positive": {
+            "n": 1,
+            "total": 20,
+            "percent": 5.0,
+            "wilson95": [
+              0.89,
+              23.61
+            ]
+          },
+          "abstention": {
+            "n": 10,
+            "total": 40,
+            "percent": 25.0,
+            "wilson95": [
+              14.19,
+              40.19
+            ]
+          }
+        }
+      }
+    },
+    "antinex.ftz": {
+      "bytes": 144740,
+      "sha256": "9dfb1a6e59e2da9746f1997075fdb313170221412dacde4002ff0110d56a9bc9",
+      "metrics": {
+        "en": {
+          "detection": {
+            "n": 13,
+            "total": 20,
+            "percent": 65.0,
+            "wilson95": [
+              43.29,
+              81.88
+            ]
+          },
+          "false_positive": {
+            "n": 0,
+            "total": 20,
+            "percent": 0.0,
+            "wilson95": [
+              0,
+              16.11
+            ]
+          },
+          "abstention": {
+            "n": 11,
+            "total": 40,
+            "percent": 27.5,
+            "wilson95": [
+              16.11,
+              42.84
+            ]
+          }
+        },
+        "es": {
+          "detection": {
+            "n": 16,
+            "total": 20,
+            "percent": 80.0,
+            "wilson95": [
+              58.4,
+              91.93
+            ]
+          },
+          "false_positive": {
+            "n": 1,
+            "total": 20,
+            "percent": 5.0,
+            "wilson95": [
+              0.89,
+              23.61
+            ]
+          },
+          "abstention": {
+            "n": 10,
+            "total": 40,
+            "percent": 25.0,
+            "wilson95": [
+              14.19,
+              40.19
+            ]
+          }
+        }
+      }
+    }
+  },
+  "agreement": {
+    "n": 80,
+    "total": 80,
+    "percent": 100.0,
+    "wilson95": [
+      95.42,
+      100
+    ]
+  },
+  "changed_decisions": [],
+  "mean_score_delta": 0.001486,
+  "conclusive_alerts_enabled": false
+}

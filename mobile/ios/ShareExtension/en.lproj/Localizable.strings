@@ -1,0 +1,5 @@
+"share.receiving" = "Preparing your item…";
+"share.received" = "Open Antinex to review the shared item.";
+"share.failed" = "Open Antinex to process pending items, then share a link, text or audio again.";
+"share.tooLarge" = "Share a link up to 4 KB, text up to 8 KB or audio up to 8 MB.";
+"share.done" = "Done";

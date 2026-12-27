@@ -1,0 +1,16 @@
+<resources>
+    <string name="notification_listener_name">Acceso a notificaciones de Antinex</string>
+    <string name="risk_channel">Alertas de enlaces</string>
+    <string name="risk_title">Riesgo detectado en un enlace</string>
+    <string name="risk_body">Abre Antinex para revisar el hallazgo.</string>
+    <string name="share_failed">No se pudo importar. Comparte texto de hasta 8 KB o audio de hasta 8 MB.</string>
+    <string name="share_audio">No concluyente. El análisis experimental de voz no confirma la identidad. Llama a un número conocido.</string>
+    <string name="audio_length">No concluyente. Usa entre 4 y 30 segundos con voz clara desde el inicio.</string>
+    <string name="audio_format">No concluyente. Usa un archivo completo Opus (Ogg) o WAV a 16 o 48 kHz.</string>
+    <string name="share_clear">Sin señales detectadas en la estructura del enlace. Verifica el remitente.</string>
+    <string name="share_uncertain">No concluyente. Abre el resultado para ver el motivo.</string>
+    <string name="share_done">Listo</string>
+    <string name="share_open">Ver resultado</string>
+    <string name="text_high">Posible estafa. Señal experimental de texto. Confirma quién te escribe por otro medio.</string>
+    <string name="text_low">Señal débil. Verifica al remitente antes de compartir información.</string>
+</resources>
