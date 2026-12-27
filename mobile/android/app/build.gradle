@@ -72,6 +72,10 @@ def enableProguardInReleaseBuilds = false
  */
 def jscFlavor = 'io.github.react-native-community:jsc-android:2026004.+'
 
+def playProject = providers.environmentVariable("ANTINEX_PLAY_PROJECT_NUMBER").getOrElse("")
+if (playProject && !(playProject ==~ /[1-9][0-9]{4,17}/)) {
+    throw new GradleException("ANTINEX_PLAY_PROJECT_NUMBER must be a project number")
+}
 def reviewHost = providers.environmentVariable("ANTINEX_REVIEW_HOST").getOrElse("")
 if (reviewHost && !(reviewHost == "localhost" || reviewHost ==~ /[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)+/)) {
     throw new GradleException("ANTINEX_REVIEW_HOST must contain only a host name")
@@ -98,6 +102,7 @@ android {
         applicationId "com.antinex"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
+        buildConfigField "long", "PLAY_PROJECT_NUMBER", (playProject ?: "0")+"L"
         buildConfigField "String", "REVIEW_HOST", '"'+reviewHost+'"'
         versionCode 1
         versionName "1.0"
@@ -128,6 +133,7 @@ android {
 }
 
 dependencies {
+    implementation("com.google.android.play:integrity:1.7.0")
     implementation("androidx.biometric:biometric:1.1.0")
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.json:json:20250517")

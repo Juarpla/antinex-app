@@ -62,12 +62,16 @@ export function Review({
       if (!checked) throw new Error();
       if (mounted.current) setAnswer(checked);
     } catch (e) {
-      const code = (e as { code?: string }).code;
+      const code = (e as { code?: string } | null)?.code;
       if (!mounted.current) return;
       if (code === 'E_OFFLINE') await refresh();
       else
         setError(
-          code === 'E_LIMIT'
+          code === 'E_DAILY'
+            ? t.daily
+            : code === 'E_AUTH'
+            ? t.auth
+            : code === 'E_LIMIT'
             ? t.limit
             : code === 'E_CANCEL'
             ? t.stopped
@@ -98,6 +102,15 @@ export function Review({
           <Text style={s.note}>{t.action[answer.action]}</Text>
           <Text style={s.small}>{t.note}</Text>
         </View>
+      ) : error === t.daily ? (
+        <Text
+          testID="review-error"
+          style={s.note}
+          accessibilityRole="alert"
+          onLayout={onExpand}
+        >
+          {t.daily}
+        </Text>
       ) : busy ? (
         <Text style={s.note} accessibilityLiveRegion="polite">
           {t.pending}

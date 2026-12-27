@@ -14,11 +14,14 @@ export const reviewEn = {
   signal: 'Signal',
   quality: 'Sample',
   disclosure:
-    'Antinex sends only these three labels through its server. The server sees your IP address. Agnes may retain the summary under its privacy policy.',
+    'Google or Apple verifies the app. Antinex sees your IP and counts up to 3 free reviews a day per installation ID. Agnes receives only these labels and may retain them.',
   private:
     'Your message, URL, recording and vault contents stay on this device.',
   send: 'Send summary to Agnes',
-  pending: 'Waiting for Agnes…',
+  pending: 'Verifying the app and requesting a second opinion…',
+  daily:
+    'Free reviews resume at midnight UTC. Local checks are still available.',
+  auth: 'We couldn’t verify this installation. Your local result is unchanged.',
   limit: 'Too many requests. Wait a minute before trying again.',
   failed: 'No valid response. Your local result is unchanged.',
   stopped: 'Review stopped. Your local result is unchanged.',
@@ -82,11 +85,14 @@ export const reviewEs: typeof reviewEn = {
   signal: 'Señal',
   quality: 'Muestra',
   disclosure:
-    'Antinex envía solo estas tres etiquetas a través de su servidor. El servidor ve tu dirección IP. Agnes podría conservar el resumen según su política de privacidad.',
+    'Google o Apple verifica la app. Antinex ve tu IP y usa un identificador de instalación para contar hasta 3 consultas gratis al día. Agnes solo recibe las etiquetas y podría conservarlas.',
   private:
     'El mensaje, el enlace, la grabación y el contenido de la bóveda se quedan en el dispositivo.',
   send: 'Enviar resumen a Agnes',
-  pending: 'Esperando a Agnes…',
+  pending: 'Verificando la app y solicitando una segunda opinión…',
+  daily:
+    'Las consultas gratuitas vuelven a estar disponibles a medianoche UTC. Las verificaciones locales siguen disponibles.',
+  auth: 'No pudimos verificar esta instalación. Tu resultado local se mantiene.',
   limit: 'Demasiadas consultas. Espera un minuto antes de volver a intentarlo.',
   failed: 'No se obtuvo una respuesta válida. El resultado local se mantiene.',
   stopped: 'Se detuvo la consulta. El resultado local se mantiene.',

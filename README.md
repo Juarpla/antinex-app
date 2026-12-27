@@ -32,4 +32,4 @@ git clone https://github.com/Juarpla/antinex-api.git backend
 
 El contrato v1 de la app vive en `shared/contracts/`. Al cambiarlo, actualizar también `contracts/` en la API y verificar la paridad con el script. Desplegar antes los cambios compatibles del servidor para que las versiones instaladas de la app sigan funcionando.
 
-La consulta a Agnes está desactivada cuando falta el dominio. Una vez habilitado el servicio, el único ajuste móvil para probarlo es `ANTINEX_REVIEW_HOST=antinex-api.juarpla.workers.dev` en el entorno de Gradle o en los ajustes de compilación de Xcode. La clave pertenece exclusivamente a Cloudflare.
+La app es gratuita y no requiere cuenta. Para usar Agnes en un dispositivo, configurar el dominio y la [verificación por instalación](mobile/README.md#verificación-por-instalación). Nunca incluir en la app la clave de Agnes, el token de operador ni credenciales de servicio.

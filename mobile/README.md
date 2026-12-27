@@ -2,11 +2,26 @@
 
 La **segunda opinión de Agnes** es opcional y se pide desde un caso. El análisis local y el historial funcionan aunque falte la configuración del servidor, no haya internet o falle el proveedor. Se mantiene el escudo metálico, la navegación inferior y el contenido en inglés y español.
 
+## Verificación por instalación
+
+La app no pide cuenta, suscripción ni datos de pago. Solo al confirmar una consulta se solicitan un desafío de Antinex y una prueba de Google o Apple. La API comprueba la instalación antes de consultar a Agnes. Ni el inicio, ni el análisis local, ni la vista previa necesitan esa prueba. La falta de red, un fallo de autenticación o una cuota agotada no alteran la bóveda ni el resultado guardado.
+
+La beta permite hasta **3 consultas al día** por instalación. La disponibilidad también depende del presupuesto de tokens y del límite global del servicio. Los contadores se renuevan a las 00:00 UTC. Instalar de nuevo puede crear otra identidad. Los límites protegen el consumo por instalación y no identifican a una persona.
+
+### Configuración de una compilación de tienda
+
+1. Configurar en la [API](https://github.com/Juarpla/antinex-api#verificación-móvil) únicamente las plataformas ya registradas. Las pruebas con proveedores simulados no acreditan una instalación real.
+2. **Android**. Configurar en el entorno de Gradle `ANTINEX_REVIEW_HOST=antinex-api.juarpla.workers.dev` y `ANTINEX_PLAY_PROJECT_NUMBER` con el número público del proyecto vinculado. Se usa [Play Integrity Standard](https://developer.android.com/google/play/integrity/standard) bajo demanda y una semilla aleatoria en el almacenamiento privado excluido de copias. Probar con la firma de distribución y el canal interno de Play. El APK de desarrollo no sirve como prueba de tienda.
+3. **iOS**. Activar [App Attest](https://developer.apple.com/documentation/devicecheck/preparing-to-use-the-app-attest-service) en el App ID de la app principal, actualizar su perfil de firma y definir `ANTINEX_REVIEW_HOST=antinex-api.juarpla.workers.dev` en Xcode. La extensión sigue usando exclusivamente su grupo de apps. Usar un iPhone compatible con atestación de producción. La clave privada la gestiona el sistema. El identificador local se excluye de copias.
+4. Verificar que la primera consulta funciona sin registro, que otra consulta necesita un desafío nuevo, que la cuarta no consume tokens y que en modo avión se puede seguir verificando y reabrir el caso. Comprobar el reinicio de cuota con otro día UTC. Si falta la configuración de tienda se conserva el modo local.
+
+[Ver estado de cuota agotada en Android](../docs/h7/daily-es-android.png). Esta captura utiliza un 429 controlado de prueba.
+
 ## Probar H7
 
 1. Abre un caso de enlace, mensaje o audio. También puedes verificar `http://example.invalid/h7`. El hallazgo y la recomendación local aparecen primero.
 2. Con el servicio configurado y conexión, pulsa **Ver resumen antes de enviar** o **Preview summary**. Revisa la categoría, la señal y la calidad. Cancelar, cerrar o abrir otro caso descarta la vista previa.
-3. Pulsa **Enviar resumen a Agnes** o **Send summary to Agnes** para una sola consulta. Los únicos datos del caso que salen son tres etiquetas del [catálogo](../shared/contracts/review.json). La app no envía originales ni genera un resumen libre con el asistente. El servidor recibe la IP de conexión. La respuesta orienta sobre el próximo paso y no puede confirmar fraude o identidad.
+3. Pulsa **Enviar resumen a Agnes** o **Send summary to Agnes** para una sola consulta. Los únicos datos del caso que salen son tres etiquetas del [catálogo](../shared/contracts/review.json). La app no envía originales ni genera un resumen libre con el asistente. Antinex ve la IP y verifica un identificador seudónimo y una prueba de la app. Agnes no recibe esos datos de instalación. La respuesta orienta sobre el próximo paso y no puede confirmar fraude o identidad.
 4. Cierra y vuelve al caso. Solo se conserva el resultado local. Repite sin conexión y vuelve a conectar el dispositivo. No queda ninguna solicitud en cola. El estado de red se consulta al abrir, al regresar a la app, al solicitar la vista previa y antes de enviar. Si la red cambia con la pantalla abierta, usa **Comprobar conexión** cuando esté disponible.
 5. Sin dominio configurado verás **Sin configurar** o [**Not configured**](../docs/h7/disabled-ios.png). La app no intenta conectarse a Agnes. Consulta la [guía del servicio y las claves](https://github.com/Juarpla/antinex-api#readme) para preparar un entorno de prueba.
 
@@ -50,7 +65,7 @@ En iOS compila el esquema Antinex para simulador con el ajuste de compilación `
 
 - En Android se verificaron la cancelación sin envío, el doble toque con una petición, el modo avión antes de enviar, la reconexión sin reenvíos, la persistencia tras reiniciar y los fallos simulados de espera, proveedor y formato.
 - En el simulador de iPhone se verificaron vista previa, cancelación, envío, resultado local sin cambios y reapertura sin conservar la segunda opinión. El simulador comparte la red del Mac. Queda pendiente el modo avión en un iPhone físico.
-- Las pruebas del backend ejercitan la ruta HTTP y el adaptador con transporte simulado, incluidos datos privados marcados y respuestas malformadas. Una prueba independiente con el conector de Agnes y tres etiquetas sintéticas devolvió códigos válidos. Falta probar el recorrido completo por HTTPS con las credenciales del servidor desplegado.
+- Las pruebas del backend ejercitan la ruta HTTP y el adaptador con transporte simulado, incluidos datos privados marcados y respuestas malformadas. Una prueba independiente con el conector de Agnes y tres etiquetas sintéticas devolvió códigos válidos. La verificación de tienda requiere credenciales de Play y un perfil de App Attest. El servidor local de interfaz omite la atestación para simular el proveedor y solo se usa con localhost.
 
 # Antinex · H6
 

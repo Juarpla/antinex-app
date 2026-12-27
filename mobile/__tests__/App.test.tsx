@@ -488,3 +488,26 @@ test('a newly shared case always requires a new preview', async () => {
   await press('review-preview');
   expect(field('review-category').props.children).toBe('Voice');
 });
+
+test.each(['en-US', 'es-419'] as const)(
+  'free allowance and installation checks keep the local result in %s',
+  async locale => {
+    bridge.language.mockResolvedValue(locale);
+    await openReview();
+    const original = field('result-title').props.children;
+    await press('review-preview');
+    bridge.requestReview.mockRejectedValueOnce({ code: 'E_AUTH' });
+    await press('review-send');
+    expect(field('review-error').props.children).toBe(
+      strings[locale].review.auth,
+    );
+    bridge.requestReview.mockRejectedValueOnce({ code: 'E_DAILY' });
+    await press('review-send');
+    expect(field('review-error').props.children).toBe(
+      strings[locale].review.daily,
+    );
+    expect(field('review-send')).toBeUndefined();
+    expect(field('result-title').props.children).toBe(original);
+    expect(bridge.requestReview).toHaveBeenCalledTimes(2);
+  },
+);
