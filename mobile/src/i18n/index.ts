@@ -1,3 +1,4 @@
+import { accountEn, accountEs } from './account';
 import { reviewEn, reviewEs } from './review';
 import { assistantEn, assistantEs } from './assistant';
 import { audioEn, audioEs } from './audio';
@@ -25,6 +26,7 @@ const en = {
   text: textEn,
   assistant: assistantEn,
   review: reviewEn,
+  account: accountEn,
   audio: audioEn,
   ...intakeEn,
   layers: 'Defense layers',
@@ -109,6 +111,7 @@ const es: Copy = {
   text: textEs,
   assistant: assistantEs,
   review: reviewEs,
+  account: accountEs,
   audio: audioEs,
   ...intakeEs,
   layers: 'Capas de defensa',

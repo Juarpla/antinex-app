@@ -17,6 +17,9 @@ jest.mock('react-native-safe-area-context', () => {
 });
 
 jest.mock('../src/native/NativeLinkChecks', () => ({
+  account: jest
+    .fn()
+    .mockResolvedValue({ provider: '', email: '', online: true }),
   reviewStatus: jest.fn().mockResolvedValue('disabled'),
   requestReview: jest.fn(),
   cancelReview: jest.fn().mockResolvedValue(undefined),
@@ -511,3 +514,70 @@ test.each(['en-US', 'es-419'] as const)(
     expect(bridge.requestReview).toHaveBeenCalledTimes(2);
   },
 );
+
+test('guest startup skips credentials and an offline guest can check connectivity without signing in', async () => {
+  await launch();
+  expect(bridge.account).not.toHaveBeenCalled();
+  bridge.account.mockResolvedValueOnce({
+    provider: '',
+    email: '',
+    online: false,
+  });
+  await press('tab-settings');
+  expect(field('account-label').props.children).toBe('Guest');
+  expect(field('account-open')).toBeUndefined();
+  await press('lang-es-419');
+  expect(field('account-label').props.children).toBe('Invitado');
+  await press('account-refresh');
+  await press('account-open');
+  await press('account-cancel');
+  expect(bridge.account.mock.calls).toEqual([['status'], ['status']]);
+  expect(bridge.requestReview).not.toHaveBeenCalled();
+});
+
+test.each(['apple', 'google'])(
+  'optional %s sign-in, explicit check and offline sign-out leave local history alone',
+  async provider => {
+    const user = { provider, email: 'demo@example.invalid', online: true };
+    bridge.history.mockResolvedValue([check]);
+    await launch();
+    await press('tab-settings');
+    await press('account-open');
+    bridge.account.mockResolvedValueOnce(user);
+    await press('account-' + provider);
+    expect(bridge.account).toHaveBeenLastCalledWith(provider);
+    expect(field('account-delete')).toBeDefined();
+    bridge.account.mockResolvedValueOnce(user);
+    await press('account-me');
+    expect(bridge.account).toHaveBeenLastCalledWith('me');
+    await press('tab-history');
+    bridge.account.mockResolvedValueOnce({ ...user, online: false });
+    await press('tab-settings');
+    expect(field('account-delete')).toBeUndefined();
+    expect(field('account-logout')).toBeDefined();
+    bridge.account.mockResolvedValueOnce({
+      provider: '',
+      email: '',
+      online: false,
+    });
+    await press('account-logout');
+    expect(bridge.account).toHaveBeenLastCalledWith('logout');
+    expect(field('account-label').props.children).toBe('Guest');
+    await press('tab-history');
+    expect(field('case-' + check.id)).toBeDefined();
+    expect(bridge.requestReview).not.toHaveBeenCalled();
+  },
+);
+
+test('a cancelled login or unavailable provider never blocks the guest', async () => {
+  await launch();
+  await press('tab-settings');
+  await press('account-open');
+  bridge.account.mockRejectedValueOnce({ code: 'E_CANCEL' });
+  await press('account-google');
+  bridge.account.mockRejectedValueOnce({ code: 'E_ACCOUNT' });
+  await press('account-apple');
+  expect(field('account-label').props.children).toBe('Guest');
+  await press('tab-home');
+  expect(field('verify')).toBeDefined();
+});

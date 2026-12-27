@@ -22,6 +22,7 @@
 		2594582CA4210D923F7700BF /* dictionary.cc in Sources */ = {isa = PBXBuildFile; fileRef = 1B1C77CCA1DD3E8A36215E06 /* dictionary.cc */; settings = {COMPILER_FLAGS = "-include cstdint -fexceptions"; }; };
 		26D2056095EA611E9790048C /* AntinexAudio.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = E4BB5E62C5DE61D65CA43893 /* AntinexAudio.xcframework */; };
 		26E8E9C0B45FA37F40308DC5 /* vector.cc in Sources */ = {isa = PBXBuildFile; fileRef = EDEC4DD7856C6245D9D50824 /* vector.cc */; settings = {COMPILER_FLAGS = "-include cstdint -fexceptions"; }; };
+		9AA17DC92D5C1E45FA7B0549 /* Accounts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AA17D9DF2BDA25DC002C270 /* Accounts.swift */; };
 		292180C92D5C1E45FA7B0549 /* CaseReview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9886E29DF2BDA25DC002C270 /* CaseReview.swift */; };
 		3DCC0823ADEFF477853FD9EC /* fasttext.cc in Sources */ = {isa = PBXBuildFile; fileRef = 5FDFF31797398D18F2F6A0D2 /* fasttext.cc */; settings = {COMPILER_FLAGS = "-include cstdint -fexceptions"; }; };
 		3F1E298E4A2D7CA403A328B5 /* ReactCodegen in Frameworks */ = {isa = PBXBuildFile; productRef = 947DD5EF3BE079FB7F5AFF87 /* ReactCodegen */; };
@@ -144,6 +145,7 @@
 		923A1835E1CC30B4E95D12B6 /* ShareInbox.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = ShareInbox.entitlements; sourceTree = "<group>"; };
 		93D6D0C2F2380A06D7212181 /* TextClassifier.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TextClassifier.swift; path = Antinex/Engine/TextClassifier.swift; sourceTree = "<group>"; };
 		97AAB8AECFD24E395060C1CE /* text.json */ = {isa = PBXFileReference; includeInIndex = 1; name = text.json; path = ../../shared/models/text.json; sourceTree = "<group>"; };
+		9AA17D9DF2BDA25DC002C270 /* Accounts.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Accounts.swift; path = Antinex/Engine/Accounts.swift; sourceTree = "<group>"; };
 		9886E29DF2BDA25DC002C270 /* CaseReview.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CaseReview.swift; path = Antinex/Engine/CaseReview.swift; sourceTree = "<group>"; };
 		9AA14244E9E4A38FBF910E98 /* TextEngine.cc */ = {isa = PBXFileReference; includeInIndex = 1; name = TextEngine.cc; path = ../../shared/text/TextEngine.cc; sourceTree = "<group>"; };
 		A1FC338717D395CC54C0A1B4 /* onnxruntime.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = onnxruntime.xcframework; path = ../../third_party/audio/onnxruntime.xcframework; sourceTree = "<group>"; };
@@ -359,6 +361,7 @@
 		E912EC8677E4118E0527C2B4 /* Case review */ = {
 			isa = PBXGroup;
 			children = (
+				9AA17D9DF2BDA25DC002C270 /* Accounts.swift */,
 				9886E29DF2BDA25DC002C270 /* CaseReview.swift */,
 				B9895597B4D753BB578DF194 /* review.json */,
 			);
@@ -611,6 +614,7 @@
 				70F461F84E7191C13101C359 /* TextClassifier.swift in Sources */,
 				A1132665D62460F6DD6F61F4 /* AudioClassifier.swift in Sources */,
 				7FB8923AD976AD3ABD6B91B8 /* LocalAssistant.swift in Sources */,
+				9AA17DC92D5C1E45FA7B0549 /* Accounts.swift in Sources */,
 				292180C92D5C1E45FA7B0549 /* CaseReview.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

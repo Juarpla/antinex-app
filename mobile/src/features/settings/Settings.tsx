@@ -1,3 +1,4 @@
+import { AccountPanel } from './AccountPanel';
 import { Assistance } from '../assistant/Assistance';
 import React, { useContext, useState, useEffect } from 'react';
 import {
@@ -108,6 +109,7 @@ export function Settings({
           </Text>
         )}
       </View>
+      <AccountPanel />
       <Assistance key={locale} />
       <View style={s.group}>
         <Text accessibilityRole="header" style={s.heading}>

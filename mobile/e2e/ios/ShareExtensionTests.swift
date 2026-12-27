@@ -80,6 +80,22 @@ final class ManualLinkTests: XCTestCase {
     add(shot)
   }
 
+  func testGuestAccountOptions() {
+    continueAfterFailure = false
+    app.launch()
+    element("tab-settings").tap()
+    element("lang-en-US").tap()
+    XCTAssertTrue(app.staticTexts["Guest"].waitForExistence(timeout: 8))
+    element("account-open").tap()
+    XCTAssertTrue(element("account-apple").isHittable)
+    XCTAssertTrue(element("account-google").isHittable)
+    snapshot("providers-en")
+    element("account-cancel").tap()
+    element("lang-es-419").tap()
+    XCTAssertTrue(app.staticTexts["Invitado"].waitForExistence(timeout: 5))
+    snapshot("guest-es")
+  }
+
   func testLocalCheckSurvivesTermination() {
     continueAfterFailure = false
     app.launch()
@@ -97,9 +113,11 @@ final class ManualLinkTests: XCTestCase {
     // Let the software keyboard settle on a freshly booted simulator.
     XCTAssertTrue(app.keyboards.firstMatch.waitForExistence(timeout: 8))
     let sample = "http://example.invalid/h1-private"
-    // Enter repeated letters in separate events, then verify the exact value.
-    field.typeText("ht")
-    field.typeText("tp://example.invalid/h1-private")
+    // Wait for the first controlled React Native update before typing the rest.
+    field.typeText("h")
+    let prefix = XCTNSPredicateExpectation(predicate: NSPredicate(format: "value == %@", "h"), object: field)
+    wait(for: [prefix], timeout: 4)
+    field.typeText(String(sample.dropFirst()))
     XCTAssertEqual(field.value as? String, sample)
     snapshot("input-es")
     element("analyze").tap()

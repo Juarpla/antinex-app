@@ -14,7 +14,13 @@ export type AssistantState = {
   percent: number;
   version: string;
 };
+export type Account = {
+  provider: string;
+  email: string;
+  online: boolean;
+};
 export interface Spec extends TurboModule {
+  account(action: string): Promise<Account>;
   reviewStatus(): Promise<string>;
   requestReview(reason: string): Promise<string>;
   cancelReview(): Promise<void>;

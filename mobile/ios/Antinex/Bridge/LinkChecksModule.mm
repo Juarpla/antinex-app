@@ -1,6 +1,7 @@
 #import <UserNotifications/UserNotifications.h>
 #import <React/RCTDefaultReactNativeFactoryDelegate.h>
 #import <AntinexSpec/AntinexSpec.h>
+#import <AuthenticationServices/AuthenticationServices.h>
 #import "Antinex-Swift.h"
 
 @interface LinkChecksModule : NSObject <NativeLinkChecksSpec>
@@ -10,6 +11,7 @@
   CheckStore *_store;
   LocalAssistant *_assistant;
   CaseReview *_review;
+  Accounts *_accounts;
 }
 
 + (NSString *)moduleName { return @"NativeLinkChecks"; }
@@ -19,8 +21,18 @@
     _store = [CheckStore new];
     _assistant = [LocalAssistant new];
     _review = [CaseReview new];
+    _accounts = [Accounts new];
   }
   return self;
+}
+
+- (void)account:(NSString *)action resolve:(RCTPromiseResolveBlock)resolve reject:(RCTPromiseRejectBlock)reject {
+  dispatch_async(dispatch_get_main_queue(), ^{
+    [self->_accounts perform:action finish:^(NSDictionary *result, NSString *error) {
+      if (result) resolve(result);
+      else reject(error ?: @"E_ACCOUNT", @"Account unavailable", nil);
+    }];
+  });
 }
 
 - (void)reviewStatus:(RCTPromiseResolveBlock)resolve reject:(RCTPromiseRejectBlock)reject {

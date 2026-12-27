@@ -1,0 +1,56 @@
+export const accountEn = {
+  title: 'Account',
+  guest: 'Guest',
+  local:
+    'You can check content and open your vault offline without an account.',
+  info: 'Signing in creates an account on your first visit. Antinex stores your provider ID and verified email. Your vault and history stay on this phone.',
+  open: 'Sign in or create an account',
+  apple: 'Continue with Apple',
+  google: 'Continue with Google',
+  cancel: 'Cancel',
+  busy: 'Waiting for confirmation…',
+  offline: 'You’re offline. Connect to sign in or delete an account.',
+  refresh: 'Check connection',
+  unavailable:
+    'Couldn’t complete the request. Check your connection and try again.',
+  retry: 'Try again',
+  limit: 'Too many attempts. Try again in a minute.',
+  expired: 'This session has expired. Sign in again.',
+  saved: 'Your vault and history stay on this phone.',
+  check: 'Check session',
+  valid: 'Session confirmed.',
+  logout: 'Sign out',
+  remove: 'Delete account',
+  confirm: 'Delete your Antinex account?',
+  detail:
+    'Confirm with the same provider to delete your profile and end all sessions. Your local data will stay on this phone.',
+  deleted: 'Account deleted. You’re using Antinex as a guest.',
+};
+export const accountEs: typeof accountEn = {
+  title: 'Cuenta',
+  guest: 'Invitado',
+  local: 'Puedes verificar contenido y abrir la bóveda sin cuenta ni conexión.',
+  info: 'Al entrar por primera vez se crea tu cuenta. Antinex guarda tu identificador del proveedor y tu correo verificado. La bóveda y el historial se quedan en este teléfono.',
+  open: 'Iniciar sesión o crear una cuenta',
+  apple: 'Continuar con Apple',
+  google: 'Continuar con Google',
+  cancel: 'Cancelar',
+  busy: 'Esperando confirmación…',
+  offline:
+    'Sin conexión. Necesitas internet para iniciar sesión o eliminar una cuenta.',
+  refresh: 'Comprobar conexión',
+  unavailable:
+    'No se pudo completar la solicitud. Revisa tu conexión e inténtalo de nuevo.',
+  retry: 'Reintentar',
+  limit: 'Demasiados intentos. Vuelve a intentarlo en un minuto.',
+  expired: 'La sesión venció. Vuelve a iniciar sesión.',
+  saved: 'La bóveda y el historial se quedan en este teléfono.',
+  check: 'Comprobar sesión',
+  valid: 'Sesión confirmada.',
+  logout: 'Cerrar sesión',
+  remove: 'Eliminar cuenta',
+  confirm: '¿Eliminar tu cuenta de Antinex?',
+  detail:
+    'Confirma con el mismo proveedor para eliminar tu perfil y cerrar todas las sesiones. Tus datos locales se conservarán en este teléfono.',
+  deleted: 'Cuenta eliminada. Ahora usas Antinex como invitado.',
+};

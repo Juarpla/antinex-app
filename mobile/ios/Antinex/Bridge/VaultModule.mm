@@ -1,6 +1,7 @@
 #import <UserNotifications/UserNotifications.h>
 #import <React/RCTDefaultReactNativeFactoryDelegate.h>
 #import <AntinexSpec/AntinexSpec.h>
+#import <AuthenticationServices/AuthenticationServices.h>
 #import "Antinex-Swift.h"
 
 @interface VaultModule : NSObject <NativeVaultSpec>

@@ -189,3 +189,7 @@ Inicio, Bóveda, Historial y Ajustes comparten el espacio en cuatro partes igual
 - «Sin señales detectadas» no garantiza que el enlace sea seguro.
 - El permiso de notificaciones no confirma que la revisión automática esté activa.
 - El enlace original queda fuera del historial.
+
+### Cuenta opcional en Ajustes
+
+La fila de Cuenta muestra «Invitado» o el proveedor en el extremo derecho. El grupo utiliza los mismos divisores, texto y superficies que Idioma. El acceso se despliega bajo demanda y ofrece ambas opciones con el mismo peso visual. Se explica el uso del correo antes de continuar. Sin conexión, el usuario puede consultar los datos locales y cerrar sesión. Eliminar la cuenta exige confirmación y una nueva autorización. La navegación inferior permanece disponible.

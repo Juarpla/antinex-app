@@ -32,4 +32,4 @@ git clone https://github.com/Juarpla/antinex-api.git backend
 
 El contrato v1 de la app vive en `shared/contracts/`. Al cambiarlo, actualizar también `contracts/` en la API y verificar la paridad con el script. Desplegar antes los cambios compatibles del servidor para que las versiones instaladas de la app sigan funcionando.
 
-La app es gratuita y no requiere cuenta. Para usar Agnes en un dispositivo, configurar el dominio y la [verificación por instalación](mobile/README.md#verificación-por-instalación). Nunca incluir en la app la clave de Agnes, el token de operador ni credenciales de servicio.
+La app es gratuita y abre como invitado. El [registro con Google o Apple](mobile/README.md#antinex--cuenta-opcional) se ofrece en Ajustes. Para usar Agnes en un dispositivo, configurar el dominio y la [verificación por instalación](mobile/README.md#verificación-por-instalación). Nunca incluir en la app la clave de Agnes, el token de operador ni credenciales de servicio.

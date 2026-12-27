@@ -36,6 +36,8 @@ class LinkChecksPackage : BaseReactPackage() {
 }
 
 class LinkChecksModule(private val context: ReactApplicationContext) : NativeLinkChecksSpec(context) {
+  private val accounts = Accounts(context)
+  override fun account(action: String, promise: Promise) = accounts.perform(action, promise)
   private val review = com.antinex.inference.CaseReview(context)
   override fun reviewStatus(promise: Promise) { promise.resolve(review.status()) }
   override fun requestReview(reason: String, promise: Promise) = review.request(reason, promise)
@@ -171,6 +173,8 @@ class LinkChecksModule(private val context: ReactApplicationContext) : NativeLin
     context.addLifecycleEventListener(review)
     context.addLifecycleEventListener(assistant)
     context.addActivityEventListener(picker)
+    context.addActivityEventListener(accounts)
+    context.addLifecycleEventListener(accounts)
     Intake.changed = refresh
   }
 
@@ -181,6 +185,9 @@ class LinkChecksModule(private val context: ReactApplicationContext) : NativeLin
     review.cancel()
     assistant.close()
     context.removeActivityEventListener(picker)
+    context.removeActivityEventListener(accounts)
+    context.removeLifecycleEventListener(accounts)
+    accounts.close()
     super.invalidate()
   }
 

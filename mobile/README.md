@@ -1,3 +1,23 @@
+# Antinex · Cuenta opcional
+
+La app abre directamente en Inicio. No hay registro de invitado en el servidor. La interfaz consulta el estado local al abrir Ajustes y al volver a primer plano. La cuenta sirve para reconocer el perfil cuando se vuelve a iniciar sesión. Los análisis, la bóveda y el historial permanecen en el dispositivo. El plan gratuito y la cuota de Agnes por instalación se mantienen al cambiar de cuenta.
+
+| Invitado | Proveedores | Sin conexión |
+| --- | --- | --- |
+| ![Ajustes en Android](../docs/accounts/guest-es-android.png) | ![Settings en iOS](../docs/accounts/providers-en-ios.png) | ![Modo avión](../docs/accounts/offline-es-android.png) |
+
+## Probar la cuenta
+
+1. En **Ajustes → Cuenta** o **Settings → Account**, abre las opciones y elige Apple o Google. El navegador del sistema solicita consentimiento. La primera autorización crea el perfil. Cancelar devuelve al usuario a la app.
+2. Al volver, la app muestra el proveedor y el correo verificado si lo recibió. **Comprobar sesión** consulta el perfil actual. El estado visible sin conexión refleja la última sesión guardada en el teléfono.
+3. Reinicia en modo avión. Comprueba que puedes abrir la bóveda con el desbloqueo del dispositivo, analizar un enlace y recuperar el resultado. **Cerrar sesión** elimina la sesión local incluso sin red. La revocación en el servidor se intenta si hay conexión. Una sesión sin revocar caduca a los 30 días de su emisión.
+4. **Eliminar cuenta** requiere conexión, confirmación y una nueva autorización de la misma identidad. Elimina el perfil y sus sesiones. Conserva la bóveda y el historial locales. Las cuentas de Apple y Google se mantienen independientes aunque compartan correo.
+5. Para probar la versión de tienda, repetir el flujo en dispositivos físicos con ambos proveedores, incluida la opción de Apple de ocultar el correo, la cancelación, la caducidad y la revocación. En Google, mientras el proyecto esté en pruebas, utilizar una cuenta de prueba autorizada. Antes de publicar, revisar la pantalla de consentimiento, la política de privacidad, las declaraciones de datos de las tiendas y la vía web de eliminación de cuenta.
+
+La API de cuentas utiliza el dominio público del Worker. La autorización abre el navegador de Android o ASWebAuthenticationSession en iOS. El código de autorización se canjea en el Worker. La sesión de Antinex permanece en el llavero de iOS o cifrada mediante Android Keystore en un archivo excluido de las copias. Los secretos de los proveedores se configuran únicamente en la [API](https://github.com/Juarpla/antinex-api). La sesión de Antinex se transmite solo a las rutas de cuenta. La app no inscribe al usuario en campañas de correo.
+
+Las pruebas automatizadas de perfiles usan identidades sintéticas. Las capturas muestran la app instalada en emulador Android y simulador iOS. La prueba de Android usa modo avión. El simulador de iOS comparte la conexión del Mac.
+
 # Antinex · H7
 
 La **segunda opinión de Agnes** es opcional y se pide desde un caso. El análisis local y el historial funcionan aunque falte la configuración del servidor, no haya internet o falle el proveedor. Se mantiene el escudo metálico, la navegación inferior y el contenido en inglés y español.
